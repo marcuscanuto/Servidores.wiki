@@ -1,1 +1,0 @@
-Este Wiki documenta o processo de configuração de um servidor. Para mais informações, entre em contato por email: mv.canutosilva@gmail.com
