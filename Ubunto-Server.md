@@ -52,6 +52,18 @@ A próxima etapa consiste em configurar o hardware da máquina virtual, levando 
 
 ![Definindo memória de disco](https://github.com/marcuscanuto/Servidores/blob/main/Definindo%20memoria2.png)
 
+Verifique as configurações agora para garantir que tudo esteja corretamente configurado e logo em seguida confirme em "finalizar".
+
+![VirtualBox concluindo a configuracao](https://github.com/marcuscanuto/Servidores/blob/main/ConclusaoDaVB.png)
 
 
+
+Antes de começarmos, vamos desativar a conexão de rede durante a instalação para acelerar o processo, já que, caso contrário, haveria múltiplos downloads durante a instalação. Para realizar esse procedimento, é necessário acessar as **configurações**.
+
+![Instalando SO](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_1.png)
+
+Em seguida, clique em "Rede" e na janela de configurações de rede, escolha a opção "Placa em modo bridge" na seção "Conectado a". Essa opção fará com que o computador virtual adquira o endereço IP da sua rede real, permitindo a conexão ao servidor. Além disso, na seção "Avançado", desmarque a opção "Cabo conectado" para que não haja downloads de pacotes durante a instalação, o que pode causar atrasos e tornar o processo mais lento.
+
+
+![Instalando SO](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_2.png)
 
