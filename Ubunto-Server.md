@@ -35,3 +35,12 @@ Com o arquivo .iso em mãos, crie uma nova máquina virtual no VirtualBox clican
 
 ![Maquina virtual](https://github.com/marcuscanuto/Servidores/blob/main/VirtualBOX.png)
 
+
+Agora devemos escolher o nome da máquina virtual, logo em seguida selecionar na opção "tipo" e na opção "versão" modelos compatíveis com a sua .Iso. Feito a configuração selecione a opção "próximo" para avançar. 
+
+![nome maquina virtual](https://github.com/marcuscanuto/Servidores/blob/main/VirtualBOX2.png)
+
+A próxima etapa consiste em configurar o hardware da máquina virtual, levando em consideração as especificações do seu computador. É recomendável utilizar no máximo metade da capacidade da CPU e da memória RAM disponíveis. Após realizar as configurações, basta avançar para a próxima etapa.
+
+![Definindo memória](https://github.com/marcuscanuto/Servidores/blob/main/Definindo%20memoria.png)
+
