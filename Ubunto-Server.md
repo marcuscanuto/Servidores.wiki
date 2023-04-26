@@ -80,3 +80,8 @@ Em seguida, clique em "Rede" e na janela de configurações de rede, escolha a o
 
 ![Instalando SO](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_2.png)
 
+Para iniciar o servidor virtual, clique na opção que apresenta o símbolo de uma seta verde. Essa opção é responsável por iniciar o servidor virtual e colocá-lo em funcionamento.
+
+![Instalando SO](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_1.png)
+
+
