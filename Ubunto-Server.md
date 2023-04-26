@@ -26,3 +26,9 @@ O processo de download do arquivo .iso é bastante fácil, bastando visitar o we
 
 
 ![Download Iso ubunto server](https://github.com/marcuscanuto/Servidores/blob/main/ISO.png)
+
+
+# Criando uma máquina virtual
+
+
+Com o arquivo .iso em mãos, crie uma nova máquina virtual no VirtualBox clicando em "Novo" 
