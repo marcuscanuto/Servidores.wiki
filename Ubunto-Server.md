@@ -40,7 +40,18 @@ Agora devemos escolher o nome da máquina virtual, logo em seguida selecionar na
 
 ![nome maquina virtual](https://github.com/marcuscanuto/Servidores/blob/main/VirtualBOX2.png)
 
-A próxima etapa consiste em configurar o hardware da máquina virtual, levando em consideração as especificações do seu computador. É recomendável utilizar no máximo metade da capacidade da CPU e da memória RAM disponíveis. Após realizar as configurações, basta avançar para a próxima etapa.
+A próxima etapa consiste em configurar o hardware da máquina virtual, levando em consideração as especificações do seu computador. É recomendável utilizar no máximo metade da capacidade da CPU e da memória RAM disponíveis. Após realizar as configurações, basta avançar para a próxima etapa clicando em "próximo".
 
 ![Definindo memória](https://github.com/marcuscanuto/Servidores/blob/main/Definindo%20memoria.png)
+
+
+1 - É importante selecionar um espaço em disco que atenda às necessidades da sua máquina virtual.  
+2 - **Certifique-se de que você não selecione menos de 10GB para disco rígido**, já que esse espaço pode não ser suficiente.  
+3 - Você pode selecionar mais ou menos espaço dependendo da capacidade do seu disco rígido.  
+4 - Selecione "próximo"
+
+![Definindo memória de disco](https://github.com/marcuscanuto/Servidores/blob/main/Definindo%20memoria2.png)
+
+
+
 
