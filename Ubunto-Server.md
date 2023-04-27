@@ -156,9 +156,14 @@ Para manter nossos pacotes atualizados, é importante seguir o seguintes passo.
 
 ![Instalando SO20](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_20.png)
 
-> Devemos está sempre em modo Root a partir de agora. Para acessar o modo Root digite o comando `sudo su` e confirme com sua senha.
+> 2 - Devemos está sempre em modo Root a partir de agora. Para acessar o modo Root digite o comando `sudo su` e confirme com sua senha.
 
 ![Instalando SO21](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_21.png)
+
+> 3 - Para atualizar os pacotes em seu sistema, você pode utilizar o comando "apt update" para atualizar a lista de pacotes disponíveis e em seguida utilizar o comando "apt upgrade" para baixar e atualizar os pacotes instalados em seu sistema operacional. É importante manter seus pacotes atualizados para garantir a segurança e o bom desempenho de seu sistema. Certifique-se de que você possui permissões de administrador para executar esses comandos e tenha em mente que pode ser necessário reiniciar seu sistema após a atualização para que as mudanças tenham efeito. `apt update && apt upgrade`
+
+![Atualizar pacotes](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_21.png) 
+
 
 # Utilitários para o Ubunto Server
 
