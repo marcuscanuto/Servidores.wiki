@@ -144,4 +144,6 @@ Após a reinicialização do servidor, você será direcionado para uma tela de 
 
 ![Instalando SO18](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_18.png)
 
+Assumindo que todas as etapas tenham sido realizadas corretamente, você terá acesso ao servidor.
 
+![Instalando SO19](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_19.png)
