@@ -1,4 +1,4 @@
-
+``
 ![imagem de servidor](https://github.com/marcuscanuto/Servidores/blob/main/servidor.jpg)
 
 # INTRODUÇÃO
@@ -151,3 +151,5 @@ Assumindo que todas as etapas tenham sido realizadas corretamente, você terá a
 # Utilitários para o Ubunto Server
 
 Nesta etapa do processo de instalação, iremos proceder com a instalação de diversos utilitários que serão utilizados durante a instalação do servidor Apache. Para alcançar esse objetivo, será necessário executar o código apt install nano inetutils-ping net-tools ip-tables iptraf-ng man-db openssh-server zip
+
+`<mark>tetse</mark>`
