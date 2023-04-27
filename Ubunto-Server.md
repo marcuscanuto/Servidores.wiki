@@ -147,3 +147,7 @@ Após a reinicialização do servidor, você será direcionado para uma tela de 
 Assumindo que todas as etapas tenham sido realizadas corretamente, você terá acesso ao servidor.
 
 ![Instalando SO19](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_19.png)
+
+# Utilitários para o Ubunto Server
+
+Nesta etapa do processo de instalação, iremos proceder com a instalação de diversos utilitários que serão utilizados durante a instalação do servidor Apache. Para alcançar esse objetivo, será necessário executar o código apt install nano inetutils-ping net-tools ip-tables iptraf-ng man-db openssh-server zip
