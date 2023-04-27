@@ -150,5 +150,13 @@ Assumindo que todas as etapas tenham sido realizadas corretamente, você terá a
 
 # Utilitários para o Ubunto Server
 
+## Pacote
+
+Para manter nossos pacotes atualizados, é importante seguir o seguintes passo.
+
+> 1 -Selecione a opção "Cabo Conectado" na caixa de configurações de rede da máquina virtual. Dessa forma, será possível utilizar a conexão de internet no computador virtual.
+
+![Instalando SO20](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_20.png)
+
 Nesta etapa do processo de instalação, iremos proceder com a instalação de diversos utilitários que serão utilizados durante a instalação do servidor Apache. Para alcançar esse objetivo, será necessário executar o código `apt install nano inetutils-ping net-tools ip-tables iptraf-ng man-db openssh-server zip`
 
