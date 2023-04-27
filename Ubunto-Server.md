@@ -90,56 +90,58 @@ Após ligar a máquina virtual, a tela inicial será exibida e você deverá esc
 
 Você agora deverá selecionar o seu idioma e confirmar com a tecla Enter do seu telcado. 
 
-![Instalando SO5]()
+![Instalando SO5](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_5.png)
 
 Aqui deverá ser selecionado o idioma do teclado.
 
-![Instalando SO6]()
+![Instalando SO6](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_6.png)
 
 Nesta etapa, é necessário escolher o tipo de instalação desejada. Recomenda-se selecionar a opção "Ubuntu server (minimized)" para instalar a versão mais simplificada do sistema e, em seguida, clicar em "Concluído". 
 
-![Instalando SO7]()
+![Instalando SO7](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_7.png)
 
 Esta seção apresenta as opções de entrada da rede. Caso você queira desativá-la, basta selecionar a opção "Continuar sem rede". Isso permitirá que você continue utilizando o sistema sem a conexão com a rede. Em outras palavras, se você optar por não conectar-se à rede, poderá prosseguir utilizando o sistema normalmente.
 
-![Instalando SO8]()
+![Instalando SO8](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_8.png)
 
 basta selecionar a opção "Concluído". Em outras palavras, é possível ignorar essa etapa, já que não há necessidade de configurar um proxy neste momento.
 
-![Instalando SO9]()
+![Instalando SO9](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_9.png)
 
 Pressione "Concluído" aqui
 
-![Instalando SO10]()
+![Instalando SO10](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_10.png)
 
 Pressione "Concluído" aqui
 
-![Instalando SO11]()
+![Instalando SO11](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_11.png)
 
 Aqui é apresentado um resumo das configurações, pressione o botão "Concluído" para finalizar o processo.
 
-![Instalando SO12]()
+![Instalando SO12](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_12.png)
 
 Este é um aviso importante: ao prosseguir, você estará confirmando uma alteração de configuração e não será possível voltar atrás. Por favor, esteja ciente de que, após clicar em "Continuar", suas configurações serão atualizadas e não poderão ser restauradas às anteriores. 
 
-![Instalando SO13]()
+![Instalando SO13](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_13.png)
 
 Na próxima etapa, será preciso digitar os dados de acesso, incluindo o nome do servidor e do usuário, juntamente com a senha do servidor. É fundamental não esquecer do nome de usuário e da senha, pois serão necessários para efetuar o login. Depois de preencher os campos com precisão, é só selecionar a opção "Concluído".
 
-![Instalando SO14]()
+![Instalando SO14](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_14.png)
 
 Você pode optar por não atualizar para o Ubuntu Pro e continuar clicando em "Continuar".
 
-![Instalando SO15]()
+![Instalando SO15](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_15.png)
 
 Você está sendo perguntado se deseja instalar o SSH agora, mas é possível prosseguir sem instalá-lo, pois o serviço será instalado posteriormente. Clique em "Concluído".
 
-![Instalando SO16]()
+![Instalando SO16](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_16.png)
 
 Nesta etapa, ocorrerá a instalação do sistema operacional e, se for bem-sucedida, basta clicar em "Reboot Now" para reiniciar o servidor.
 
-![Instalando SO17]()
+![Instalando SO17](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_17.png)
 
 Após a reinicialização do servidor, você será direcionado para uma tela de login, onde deverá inserir suas informações de autenticação, como nome de usuário e senha. Ao inserir as credenciais previamente criadas, você poderá acessar o sistema novamente.
+
+![Instalando SO18](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_18.png)
 
 
