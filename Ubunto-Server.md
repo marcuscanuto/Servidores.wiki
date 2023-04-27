@@ -148,9 +148,7 @@ Assumindo que todas as etapas tenham sido realizadas corretamente, você terá a
 
 ![Instalando SO19](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_19.png)
 
-# Utilitários para o Ubunto Server
-
-## Pacote
+# Pacotes
 
 Para manter nossos pacotes atualizados, é importante seguir o seguintes passo.
 
@@ -158,5 +156,13 @@ Para manter nossos pacotes atualizados, é importante seguir o seguintes passo.
 
 ![Instalando SO20](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_20.png)
 
+> Devemos está sempre em modo Root a partir de agora. Para acessar o modo Root digite o comando `sudo su` e confirme com sua senha.
+
+![Instalando SO21](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_21.png)
+
+# Utilitários para o Ubunto Server
+
+
 Nesta etapa do processo de instalação, iremos proceder com a instalação de diversos utilitários que serão utilizados durante a instalação do servidor Apache. Para alcançar esse objetivo, será necessário executar o código `apt install nano inetutils-ping net-tools ip-tables iptraf-ng man-db openssh-server zip`
 
+![utilitarios1]()
