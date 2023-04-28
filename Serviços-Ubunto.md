@@ -29,8 +29,6 @@ Isso deve recarregar as configurações do SSH e permitir que você se conecte a
 
 Após reiniciar o serviço SSH com o comando "sudo systemctl restart ssh", você pode verificar se o serviço está sendo executado corretamente usando o comando `sudo systemctl status ssh`
 
-![ssh5](https://github.com/marcuscanuto/Servidores/blob/main/SSH5.png)
-
 Esse comando mostrará o status atual do serviço SSH e informará se o serviço está em execução ou não. Ele também pode fornecer informações adicionais sobre o status do serviço, como erros ou avisos.
 
 ![ssh6](https://github.com/marcuscanuto/Servidores/blob/main/SSH6.png)
@@ -52,6 +50,18 @@ Substitua "nome_do_usuário_servidor" pelo nome de usuário válido do servidor 
 Pressione Enter e, em seguida, digite a senha do usuário quando solicitado. Isso iniciará uma conexão SSH segura com o servidor remoto.
 
 Exemplo: ssh ubuntoserver@100.100.210.255 -p 222
+
+Confirme com `yes`
+
+![ssh9](https://github.com/marcuscanuto/Servidores/blob/main/9.png)
+
+`Coloque a senha do servidor`
+
+![ssh10](https://github.com/marcuscanuto/Servidores/blob/main/10.png)
+
+Conexão concluída
+
+![ssh11](https://github.com/marcuscanuto/Servidores/blob/main/11.png)
 
 
 
