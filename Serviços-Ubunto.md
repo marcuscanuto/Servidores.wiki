@@ -15,7 +15,7 @@ Para acessar esse arquivo, abra um terminal e digite o seguinte comando:
 
 Isso abrirá o arquivo sshd_config no editor de texto Nano com privilégios de administrador (devido ao comando sudo). A partir daqui, você pode fazer as alterações necessárias no arquivo, como mudar a porta padrão do SSH ou permitir o acesso somente a usuários específicos.
 
-![ssh2]()
+![ssh2_errata](https://github.com/marcuscanuto/Servidores/blob/main/SSH2_errata.png)
 
 ![ssh3](https://github.com/marcuscanuto/Servidores/blob/main/SSH3.png)
 
