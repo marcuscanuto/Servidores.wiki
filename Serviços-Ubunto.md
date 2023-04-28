@@ -1,14 +1,57 @@
+![ssh imagem](https://github.com/marcuscanuto/Servidores/blob/main/ssh%20imagem.jpg)
+
 # Serviço SSH
+
+O SSH (Secure Shell) é um protocolo de rede criptografado que permite a conexão segura e remota entre computadores em uma rede. Ele permite que um usuário se conecte a um servidor remotamente, fornecendo um canal seguro para a transmissão de informações. O SSH é comumente usado para acessar servidores Linux ou Unix a partir de um computador local ou de outro servidor remoto. Ele permite que os usuários executem comandos e gerenciem o sistema remoto como se estivessem fisicamente conectados a ele. O SSH é uma ferramenta essencial para a administração remota de servidores e computadores em uma rede.
+
+### Configurando
 
 No Linux, a maioria das configurações são armazenadas em arquivos de texto. Para configurar o serviço SSH, você pode acessar o arquivo de configuração sshd_config, que está localizado em `/etc/ssh/sshd_config.`
 
 Para acessar esse arquivo, abra um terminal e digite o seguinte comando:
 `sudo nano /etc/ssh/sshd_config`
 
+![ssh1](https://github.com/marcuscanuto/Servidores/blob/main/SSH1.png)
+
 Isso abrirá o arquivo sshd_config no editor de texto Nano com privilégios de administrador (devido ao comando sudo). A partir daqui, você pode fazer as alterações necessárias no arquivo, como mudar a porta padrão do SSH ou permitir o acesso somente a usuários específicos.
+
+![ssh2]()
+
+![ssh3](https://github.com/marcuscanuto/Servidores/blob/main/SSH3.png)
 
 Após fazer as alterações, salve o arquivo pressionando as teclas Ctrl+O, seguido de Enter, e depois saia do editor de texto pressionando Ctrl+X. Lembre-se de reiniciar o serviço SSH para que as alterações entrem em vigor, digitando o seguinte comando:
 
 `sudo systemctl restart ssh`
 
 Isso deve recarregar as configurações do SSH e permitir que você se conecte ao servidor com as novas configurações.
+
+![ssh4](https://github.com/marcuscanuto/Servidores/blob/main/SSH4.png)
+
+Após reiniciar o serviço SSH com o comando "sudo systemctl restart ssh", você pode verificar se o serviço está sendo executado corretamente usando o comando `sudo systemctl status ssh`
+
+![ssh5](https://github.com/marcuscanuto/Servidores/blob/main/SSH5.png)
+
+Esse comando mostrará o status atual do serviço SSH e informará se o serviço está em execução ou não. Ele também pode fornecer informações adicionais sobre o status do serviço, como erros ou avisos.
+
+![ssh6](https://github.com/marcuscanuto/Servidores/blob/main/SSH6.png)
+
+![ssh7](https://github.com/marcuscanuto/Servidores/blob/main/SSH7.png)
+
+Está funcionando corretamente.
+
+### Como acessar o SSH.
+
+Para se conectar ao servidor usando o SSH, você precisa conhecer o endereço IP do servidor. Uma maneira de obter o endereço IP do servidor é usando o comando `ifconfig`, que exibe informações sobre as interfaces de rede do sistema. O endereço do servidor é "100.100.201.161".
+
+![ssh8](https://github.com/marcuscanuto/Servidores/blob/main/SSH8.png)
+
+Para se conectar ao servidor via SSH, abra o terminal do seu computador local e digite o seguinte comando: "ssh nome_do_usuário_servidor@endereço_IP_do_servidor -p número_da_porta".
+
+Substitua "nome_do_usuário_servidor" pelo nome de usuário válido do servidor SSH e "endereço_IP_servidor" pelo endereço IP do servidor que você encontrou anteriormente. Também substitua "número_da_porta" pela porta SSH que você configurou no arquivo de configuração do SSH.
+
+Pressione Enter e, em seguida, digite a senha do usuário quando solicitado. Isso iniciará uma conexão SSH segura com o servidor remoto.
+
+Exemplo: ssh ubuntoserver@100.100.210.255 -p 222
+
+
+
