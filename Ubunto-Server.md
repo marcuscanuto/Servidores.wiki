@@ -168,12 +168,26 @@ Para manter nossos pacotes atualizados, é importante seguir o seguintes passo.
 # Utilitários para o Ubunto Server
 
 
-Nesta etapa do processo de instalação, iremos proceder com a instalação de diversos utilitários que serão utilizados durante a instalação do servidor. Para alcançar esse objetivo, será necessário executar o código `apt install nano inetutils-ping net-tools ip-tables iptraf-ng man-db openssh-server zip`
+Nesta etapa do processo de instalação, iremos proceder com a instalação de diversos utilitários que serão utilizados durante a instalação do servidor. Para alcançar esse objetivo, será necessário executar o código `sudo apt install nano inetutils-ping net-tools iptables iptraf-ng man-db openssh-server zip`
+
+![utilitarios1](https://github.com/marcuscanuto/Servidores/blob/main/Utilit%C3%A1rios.png)
+
+![utilitarios2](https://github.com/marcuscanuto/Servidores/blob/main/Utilit%C3%A1rios2.png)
 
 Os pacotes que serão instalados são: 
 
 **Nano:** O Nano é um editor de texto baseado em terminal popular e versátil para Linux. 
 
+**inetutils-ping:** É uma ferramenta de linha de comando que testa a conectividade da rede enviando pacotes de dados para um endereço IP e medindo a latência e a taxa de perda de pacotes. É útil para diagnosticar problemas de rede e verificar a conectividade entre dispositivos em uma rede local.
 
+**Net-tools:** É um conjunto de ferramentas de rede que oferece um conjunto de comandos de linha de comando que permitem visualizar informações importantes da rede, como endereços IP, rotas e conexões abertas. Entre os comandos mais conhecidos estão o ifconfig, que permite visualizar e configurar as interfaces de rede, o route, que exibe e edita a tabela de roteamento, e o netstat, que mostra estatísticas de rede e informações de conexões ativas. Essas ferramentas são úteis para diagnosticar problemas de rede, monitorar a atividade da rede e configurar as interfaces de rede.
 
-![utilitarios1]()
+**iptables:** É uma ferramenta de linha de comando que oferece recursos para gerenciamento de firewall em sistemas Linux. Ele permite bloquear ou permitir o tráfego de rede com base em regras definidas pelo usuário, utilizando um conjunto de filtros que podem ser aplicados às conexões de entrada, saída e encaminhadas por um determinado dispositivo. Com o iptables, os administradores de sistemas podem criar regras de firewall que limitam ou controlam o acesso a serviços específicos, como SSH, HTTP ou FTP, além de proteger a rede contra ataques maliciosos. A ferramenta oferece uma ampla gama de opções para personalizar as regras de firewall e garantir a segurança da rede.
+
+**iptraf-ng:** É uma ferramenta de monitoramento de rede com interface gráfica que exibe informações em tempo real sobre o tráfego de rede. É usado para identificar gargalos e problemas de desempenho na rede.
+
+**man-db:** É um sistema de gerenciamento de manuais de usuário do Linux que fornece acesso rápido a informações detalhadas sobre comandos e programas do sistema, ajudando os usuários a aprender e usar o sistema operacional. É uma ferramenta essencial para administradores de sistemas e usuários avançados.
+
+**OpenSSH-server:** É um servidor SSH que permite acesso remoto seguro a servidores Linux. Ele criptografa a conexão entre o cliente e o servidor, garantindo a segurança da comunicação. É amplamente usado na administração de sistemas Linux em ambientes corporativos ou em nuvem.
+
+**Zip:** uma ferramenta para compactar arquivos no formato ZIP. Ele permite criar, extrair e manipular arquivos compactados.
