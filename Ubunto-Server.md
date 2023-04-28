@@ -25,7 +25,7 @@ Placa de rede: Gigabit
 O processo de download do arquivo .iso é bastante fácil, bastando visitar o website oficial de downloads https://ubuntu.com/download/server e selecionar a opção "Download Ubuntu Server". Eu optei por utilizar a versão Ubuntu Server 22.04.2 LTS.
 
 
-![Download Iso ubunto server](https://github.com/marcuscanuto/Servidores/blob/main/ISO.png)
+![Download Iso ubuntu server](https://github.com/marcuscanuto/Servidores/blob/main/ISO.png)
 
 
 #  VirtualBox 
@@ -70,7 +70,7 @@ Vamos adicionar a.Iso ao seu sistema virtual. Para fazer isso, siga estes passos
 ![Instalando SO3](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_3.png)
 .
 
-# Instalando sistema operacional - Ubunto Server
+# Instalando sistema operacional - Ubuntu Server
 
 Antes de começarmos, vamos desativar a conexão de rede durante a instalação para acelerar o processo, já que, caso contrário, haveria múltiplos downloads durante a instalação. Para realizar esse procedimento, é necessário acessar as **configurações**.
 
@@ -165,7 +165,7 @@ Para manter nossos pacotes atualizados, é importante seguir o seguintes passo.
 ![Atualizar pacotes](https://github.com/marcuscanuto/Servidores/blob/main/Instalando_SO_21.png) 
 
 
-# Utilitários para o Ubunto Server
+# Utilitários para o Ubuntu Server
 
 
 Nesta etapa do processo de instalação, iremos proceder com a instalação de diversos utilitários que serão utilizados durante a instalação do servidor. Para alcançar esse objetivo, será necessário executar o código `sudo apt install nano inetutils-ping net-tools iptables iptraf-ng man-db openssh-server zip`
