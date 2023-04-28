@@ -75,7 +75,72 @@ Para instalar o Apache, vamos executar o comando `apt install apache2 apache2-do
 
 ![apache1]()
 
+Continue com a opção Y e pressione enter.
+
+![apache2]()
+
+
+Após a instalação bem-sucedida do Apache, é possível acessar a página padrão do servidor digitando o IP do seu servidor no navegador. Se tudo estiver configurado corretamente, você verá uma página como a imagem a seguir. Certifique-se de que o IP inserido esteja correto e que o servidor esteja em execução antes de tentar acessar a página
+
+![apache3]()
+
+
+### Acessando arquivos de configurações 
+
+**siga os passos a seguir:**
+
+> Digite o comando `cd /etc/apache2` e pressione Enter. Isso levará você para a pasta onde as configurações do Apache estão localizadas.  
+
+![arquivos do apache]()
+
+> Para verificar o conteúdo da pasta, digite o comando ls e pressione Enter. Isso irá listar todos os arquivos e pastas presentes na pasta /etc/apache2.  
+
+> Certifique-se de que você tem permissões suficientes para acessar a pasta /etc/apache2. Se você não tiver permissões suficientes, você pode precisar executar o comando com sudo para obter privilégios de administrador.
+
+O Apache é um servidor web amplamente utilizado e suas configurações são definidas em arquivos localizados na pasta /etc/apache2. Aqui está uma descrição mais detalhada dos principais arquivos e pastas de configuração do Apache:
+
+**apache2.conf:** este é o arquivo de configuração principal do Apache e contém as configurações globais do servidor, como o diretório raiz do servidor, os módulos carregados e as opções de log.
+
+**ports.conf:** este arquivo define as portas nas quais o servidor web Apache escuta as conexões. A porta padrão para conexões HTTP é 80, enquanto a porta padrão para conexões HTTPS é 443.
+
+**sites-available e sites-enabled:** estas pastas contêm os arquivos de configuração que definem os sites virtuais que o Apache pode servir. O diretório sites-available contém os arquivos de configuração para todos os sites virtuais disponíveis, enquanto o diretório sites-enabled contém links simbólicos para os arquivos de configuração que estão ativos.
+
+**mods-available e mods-enabled:** estas pastas contêm os arquivos de configuração que definem os módulos do Apache que estão disponíveis e habilitados. O diretório mods-available contém os arquivos de configuração para todos os módulos disponíveis, enquanto o diretório mods-enabled contém links simbólicos para os arquivos de configuração dos módulos habilitados.
+
+**envvars:** este arquivo define as variáveis de ambiente usadas pelo Apache, como o usuário e o grupo sob os quais o servidor é executado.
+
+**conf-available e conf-enabled:** estas pastas contêm arquivos de configuração que são usados para definir opções globais do servidor ou módulos que não têm um arquivo de configuração dedicado. O diretório conf-available contém os arquivos de configuração para todas as opções globais ou módulos disponíveis, enquanto o diretório conf-enabled contém links simbólicos para os arquivos de configuração que estão ativos.
+
+**magic:** este arquivo contém as especificações de formato de arquivo usadas pelo Apache e outros utilitários para determinar o tipo de conteúdo de um arquivo com base em seu conteúdo.
 
 
 
+O arquivo de log do Apache é uma ferramenta essencial para monitorar as atividades do servidor e solucionar problemas. Ele registra informações sobre as solicitações que são feitas ao servidor, como o endereço IP do cliente, a data e hora da solicitação, o tipo de solicitação (por exemplo, GET, POST), o recurso solicitado, o código de status da resposta e outros detalhes relevantes. Pode ser acessado no seguinte caminho **/var/log/apache2**
+
+O arquivo de log do Apache pode ser usado para várias finalidades, incluindo:
+
+> 1 - Monitorar o tráfego de rede: o arquivo de log pode ajudar a identificar quantas solicitações foram feitas ao servidor, quais recursos foram solicitados com mais frequência e qual é o padrão de tráfego de rede.
+
+> 2 -Detectar problemas: o arquivo de log pode ajudar a identificar problemas no servidor, como erros de página não encontrada, erros de autenticação, erros de conexão ou outros erros que possam estar ocorrendo.
+
+> 3 - Investigar ataques: o arquivo de log pode ajudar a identificar tentativas de acesso não autorizado ao servidor, como tentativas de login falhadas, solicitações maliciosas ou outros tipos de ataques.
+
+![apache4]()
+
+
+# Configurações gerais
+
+Antes de iniciar as configurações, é importante ressaltar algumas práticas recomendadas. Sempre que fizermos uma modificação em um arquivo de configuração, devemos reiniciar o serviço e verificar seu status de funcionamento. Isso evita problemas futuros e torna mais fácil identificar erros caso ocorram.
+
+Agora, podemos começar a configurar o Apache. Vamos entrar no diretório "conf-enabled" e abrir o arquivo "charset.conf".
+
+![apache5]()
+
+Dentro do arquivo "charset.conf", podemos encontrar a linha "AddDefaultCharset UTF-8" comentada com um "#" no início. Essa configuração faz com que o servidor reconheça caracteres especiais, como letras com acentos, por padrão.
+
+Para ativar essa configuração, basta remover o "#" do início da linha, o que irá descomentar a configuração e habilitar o reconhecimento de caracteres especiais pelo servidor. Agora salve a configuração e reinicie o serviço.
+
+![apache6]()
+
+![apache7]()
 
