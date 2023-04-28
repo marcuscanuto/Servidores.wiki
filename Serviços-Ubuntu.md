@@ -64,8 +64,13 @@ Conexão concluída
 ![ssh11](https://github.com/marcuscanuto/Servidores/blob/main/11.png)
 
 
-![apache]()
+
 # Serviço Web - Apache
+
+
+
+![apache](https://github.com/marcuscanuto/Servidores/blob/main/APACHE.png)
+
 
 O serviço Apache é um software de servidor web gratuito e de código aberto que permite a publicação de conteúdo na internet. Ele suporta diversas linguagens de programação, incluindo PHP, Python e Perl, e é altamente configurável, permitindo ajustes para atender às necessidades específicas de cada projeto. O Apache é amplamente utilizado em todo o mundo por empresas, organizações e indivíduos para hospedar sites e aplicativos web, e é considerado um dos servidores web mais confiáveis e seguros disponíveis.
 
@@ -73,16 +78,16 @@ O serviço Apache é um software de servidor web gratuito e de código aberto qu
 
 Para instalar o Apache, vamos executar o comando `apt install apache2 apache2-doc` como usuário root. Esse comando baixará e instalará o servidor web Apache juntamente com a sua documentação. Certifique-se de estar logado como root antes de executar esse comando.
 
-![apache1]()
+![apache1](https://github.com/marcuscanuto/Servidores/blob/main/APACHE1.png)
 
 Continue com a opção Y e pressione enter.
 
-![apache2]()
+![apache2](https://github.com/marcuscanuto/Servidores/blob/main/APACHE2.png)
 
 
 Após a instalação bem-sucedida do Apache, é possível acessar a página padrão do servidor digitando o IP do seu servidor no navegador. Se tudo estiver configurado corretamente, você verá uma página como a imagem a seguir. Certifique-se de que o IP inserido esteja correto e que o servidor esteja em execução antes de tentar acessar a página
 
-![apache3]()
+![apache3](https://github.com/marcuscanuto/Servidores/blob/main/APACHE3.jpeg)
 
 
 ### Acessando arquivos de configurações 
@@ -91,7 +96,7 @@ Após a instalação bem-sucedida do Apache, é possível acessar a página padr
 
 > Digite o comando `cd /etc/apache2` e pressione Enter. Isso levará você para a pasta onde as configurações do Apache estão localizadas.  
 
-![arquivos do apache]()
+![arquivos do apache](https://github.com/marcuscanuto/Servidores/blob/main/arquivosApache.png)
 
 > Para verificar o conteúdo da pasta, digite o comando ls e pressione Enter. Isso irá listar todos os arquivos e pastas presentes na pasta /etc/apache2.  
 
@@ -125,7 +130,7 @@ O arquivo de log do Apache pode ser usado para várias finalidades, incluindo:
 
 > 3 - Investigar ataques: o arquivo de log pode ajudar a identificar tentativas de acesso não autorizado ao servidor, como tentativas de login falhadas, solicitações maliciosas ou outros tipos de ataques.
 
-![apache4]()
+![apache4](https://github.com/marcuscanuto/Servidores/blob/main/APACHE4.png)
 
 
 # Configurações gerais
@@ -134,13 +139,13 @@ Antes de iniciar as configurações, é importante ressaltar algumas práticas r
 
 Agora, podemos começar a configurar o Apache. Vamos entrar no diretório "conf-enabled" e abrir o arquivo "charset.conf".
 
-![apache5]()
+![apache5](https://github.com/marcuscanuto/Servidores/blob/main/APACHE5.png)
 
 Dentro do arquivo "charset.conf", podemos encontrar a linha "AddDefaultCharset UTF-8" comentada com um "#" no início. Essa configuração faz com que o servidor reconheça caracteres especiais, como letras com acentos, por padrão.
 
 Para ativar essa configuração, basta remover o "#" do início da linha, o que irá descomentar a configuração e habilitar o reconhecimento de caracteres especiais pelo servidor. Agora salve a configuração e reinicie o serviço.
 
-![apache6]()
+![apache6](https://github.com/marcuscanuto/Servidores/blob/main/APACHE6.png)
 
-![apache7]()
+![apache7](https://github.com/marcuscanuto/Servidores/blob/main/APACHE7.png)
 
