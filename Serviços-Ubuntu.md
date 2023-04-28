@@ -133,7 +133,7 @@ O arquivo de log do Apache pode ser usado para várias finalidades, incluindo:
 ![apache4](https://github.com/marcuscanuto/Servidores/blob/main/APACHE4.png)
 
 
-# Configurações gerais
+### Configurações gerais
 
 Antes de iniciar as configurações, é importante ressaltar algumas práticas recomendadas. Sempre que fizermos uma modificação em um arquivo de configuração, devemos reiniciar o serviço e verificar seu status de funcionamento. Isso evita problemas futuros e torna mais fácil identificar erros caso ocorram.
 
