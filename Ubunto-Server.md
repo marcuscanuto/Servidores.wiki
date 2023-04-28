@@ -168,6 +168,12 @@ Para manter nossos pacotes atualizados, é importante seguir o seguintes passo.
 # Utilitários para o Ubunto Server
 
 
-Nesta etapa do processo de instalação, iremos proceder com a instalação de diversos utilitários que serão utilizados durante a instalação do servidor Apache. Para alcançar esse objetivo, será necessário executar o código `apt install nano inetutils-ping net-tools ip-tables iptraf-ng man-db openssh-server zip`
+Nesta etapa do processo de instalação, iremos proceder com a instalação de diversos utilitários que serão utilizados durante a instalação do servidor. Para alcançar esse objetivo, será necessário executar o código `apt install nano inetutils-ping net-tools ip-tables iptraf-ng man-db openssh-server zip`
+
+Os pacotes que serão instalados são: 
+
+**Nano:** O Nano é um editor de texto baseado em terminal popular e versátil para Linux. 
+
+
 
 ![utilitarios1]()
