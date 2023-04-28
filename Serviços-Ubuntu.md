@@ -64,7 +64,16 @@ Conexão concluída
 ![ssh11](https://github.com/marcuscanuto/Servidores/blob/main/11.png)
 
 
+![apache]()
 # Serviço Web - Apache
+
+O serviço Apache é um software de servidor web gratuito e de código aberto que permite a publicação de conteúdo na internet. Ele suporta diversas linguagens de programação, incluindo PHP, Python e Perl, e é altamente configurável, permitindo ajustes para atender às necessidades específicas de cada projeto. O Apache é amplamente utilizado em todo o mundo por empresas, organizações e indivíduos para hospedar sites e aplicativos web, e é considerado um dos servidores web mais confiáveis e seguros disponíveis.
+
+### Como baixar e instalar o apache
+
+Para instalar o Apache, vamos executar o comando `apt install apache2 apache2-doc` como usuário root. Esse comando baixará e instalará o servidor web Apache juntamente com a sua documentação. Certifique-se de estar logado como root antes de executar esse comando.
+
+![apache1]()
 
 
 
