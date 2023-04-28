@@ -65,7 +65,14 @@ Conexão concluída
 
 
 
+
+
+
+
+
 # Serviço Web - Apache
+
+
 
 
 
@@ -149,3 +156,26 @@ Para ativar essa configuração, basta remover o "#" do início da linha, o que 
 
 ![apache7](https://github.com/marcuscanuto/Servidores/blob/main/APACHE7.png)
 
+
+Para prosseguirmos com a configuração, voltaremos à pasta do Apache e abriremos o arquivo "apache2.conf". Lá, iremos modificar a opção "Timeout", que define o tempo que uma conexão do cliente permanece aberta. É importante lembrar que deixar o tempo muito alto pode consumir recursos do servidor e afetar o desempenho.
+
+Nessa configuração, vamos definir o valor de 60 segundos para o Timeout. Assim, as conexões do cliente serão encerradas automaticamente após um minuto de inatividade, evitando problemas de desempenho e liberando recursos do servidor.
+
+![apache8]()
+
+![apache9]()
+
+Para configurar o parâmetro MaxKeepAliveRequests no arquivo apache2.conf, que define a quantidade de solicitações que podem ser enviadas por uma única conexão mantida ativa, ajudando a equilibrar o desempenho e o uso de recursos do servidor, basta localizá-lo no arquivo e definir um valor para ele. No caso, você pode definir o valor como 50, como exemplo.
+
+![apache10]()
+
+Dentro do arquivo apache2.conf, podemos encontrar o trecho de código referente ao **<Directory /usr/share>**. Nele, a configuração `Require all granted `permite que todas as requisições tenham acesso ao conteúdo deste diretório. Para negar o acesso a esse diretório, devemos modificar a configuração para `Require all denied`. É importante lembrar que essa configuração pode ser útil em casos em que não queremos que determinados arquivos ou pastas do sistema de arquivos estejam disponíveis através do servidor web.
+
+A configuração "Require all denied" no diretório /usr/share significa que nenhuma solicitação será permitida nesse diretório. O diretório /usr/share é um diretório do sistema que contém arquivos de dados compartilhados entre diferentes aplicativos instalados no sistema. Alguns desses arquivos podem ser críticos para o funcionamento do sistema e não devem ser acessados diretamente pelos usuários ou pelo servidor web. Além disso, permitir o acesso a este diretório pode potencialmente expor informações sensíveis ou permitir a execução de arquivos maliciosos. Portanto, é recomendável negar o acesso a este diretório para aumentar a segurança do sistema.
+
+
+![apache11]()
+
+Para aplicar as mudanças que foram feitas na configuração do Apache, você precisa reiniciar o serviço. Para isso, digite o seguinte comando no terminal: `/etc/init.d/apache2 restart`.
+
+Depois de reiniciar, você pode verificar se tudo está funcionando corretamente com o comando: `/etc/init.d/apache2 status`. Ele exibirá o status atual do serviço e você poderá verificar se não há erros ou problemas.
