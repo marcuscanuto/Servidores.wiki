@@ -230,23 +230,23 @@ Após editar o arquivo de configuração "010-canuto.conf", é necessário reini
 
 Vamos remover o site padrão do Apache que está localizado na pasta /var/www/html. Para isso, basta acessar essa pasta e digitar o comando `rm index.html`, que irá excluir o arquivo index.html presente nessa pasta e verificamos se não tem nada com o comando `ls`.
 
-![apache23]()
+![apache23](https://github.com/marcuscanuto/Servidores/blob/main/APACHE23.png)
 
 Para personalizar a página inicial do Apache, podemos acessar o site https://html5up.net/, onde encontramos diversos modelos de sites em HTML disponíveis para download. Escolha o modelo de sua preferência e faça o download do arquivo compactado.
 
-![apache24]()
+![apache24](https://github.com/marcuscanuto/Servidores/blob/main/APACHE24.jpeg)
 
 Para baixar um site HTML do https://html5up.net/, primeiro certifique-se de estar dentro do diretório correto, que é /var/www/html. Em seguida, acesse o site, escolha o template desejado e copie o link de download. Depois, digite o comando `wget --no-check-certificate link_de_download` (sem as aspas), substituindo "link_de_download" pelo link copiado. Por exemplo, `wget --no-check-certificate https://html5up.net/halcyonic/download`. Isso fará o download do template para o diretório atual. No final execute o comando `ls` para ver se o arquivo foi baixado e está compactado.
 
-![apache25]()
+![apache25](https://github.com/marcuscanuto/Servidores/blob/main/APACHE25.png)
 
 Use o comando `unzip download` para descompactar o arquivo. depois use o comandon `ls` para ver os arquivos descompactados.
 
-![apache26]()
+![apache26](https://github.com/marcuscanuto/Servidores/blob/main/APACHE26.png)
 
 Devemos remover o arquivo downloads já que não vamos mais utilizar. Utilize o seguinte comando `rm download`
 
-![apache27]()
+![apache27](https://github.com/marcuscanuto/Servidores/blob/main/APACHE27.png)
 
 Para realizar o teste execute o endereço do seu servidor no navegador para ver a página adicionada.
 
