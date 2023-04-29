@@ -161,24 +161,24 @@ Para prosseguirmos com a configuração, voltaremos à pasta do Apache e abrirem
 
 Nessa configuração, vamos definir o valor de 60 segundos para o Timeout. Assim, as conexões do cliente serão encerradas automaticamente após um minuto de inatividade, evitando problemas de desempenho e liberando recursos do servidor.
 
-![apache8]()
+![apache8](https://github.com/marcuscanuto/Servidores/blob/main/APACHE8.png)
 
-![apache9]()
+![apache9](https://github.com/marcuscanuto/Servidores/blob/main/APACHE9.png)
 
 Para configurar o parâmetro MaxKeepAliveRequests no arquivo apache2.conf, que define a quantidade de solicitações que podem ser enviadas por uma única conexão mantida ativa, ajudando a equilibrar o desempenho e o uso de recursos do servidor, basta localizá-lo no arquivo e definir um valor para ele. No caso, você pode definir o valor como 50, como exemplo.
 
-![apache10]()
+![apache10](https://github.com/marcuscanuto/Servidores/blob/main/APACHE10.png)
 
-![apache11]()
+![apache11](https://github.com/marcuscanuto/Servidores/blob/main/APACHE11.png)
 
 Dentro do arquivo apache2.conf, podemos encontrar o trecho de código referente ao **<Directory /usr/share>**. Nele, a configuração `Require all granted `permite que todas as requisições tenham acesso ao conteúdo deste diretório. Para negar o acesso a esse diretório, devemos modificar a configuração para `Require all denied`. É importante lembrar que essa configuração pode ser útil em casos em que não queremos que determinados arquivos ou pastas do sistema de arquivos estejam disponíveis através do servidor web.
 
 A configuração "Require all denied" no diretório /usr/share significa que nenhuma solicitação será permitida nesse diretório. O diretório /usr/share é um diretório do sistema que contém arquivos de dados compartilhados entre diferentes aplicativos instalados no sistema. Alguns desses arquivos podem ser críticos para o funcionamento do sistema e não devem ser acessados diretamente pelos usuários ou pelo servidor web. Além disso, permitir o acesso a este diretório pode potencialmente expor informações sensíveis ou permitir a execução de arquivos maliciosos. Portanto, é recomendável negar o acesso a este diretório para aumentar a segurança do sistema.
 
 
-![apache12]()
+![apache12](https://github.com/marcuscanuto/Servidores/blob/main/APACHE12.png)
 
-![apache13]()
+![apache13](https://github.com/marcuscanuto/Servidores/blob/main/APACHE13.png)
 
 Para aplicar as mudanças que foram feitas na configuração do Apache, você precisa salvar e reiniciar o serviço. Para reiniciar, digite o seguinte comando no terminal: `/etc/init.d/apache2 restart`.
 
@@ -186,15 +186,15 @@ Depois de reiniciar, você pode verificar se tudo está funcionando corretamente
 
 Para reiniciar o serviço Apache, digite o comando `sudo /etc/init.d/apache2 restart` no terminal do seu sistema operacional.
 
-![apache14]()
+![apache14](https://github.com/marcuscanuto/Servidores/blob/main/APACHE14.png)
 
 Para verificar o status atual do serviço Apache, digite o comando `sudo /etc/init.d/apache2 status` no terminal do seu sistema operacional. Este comando exibirá se o serviço está em execução ou não.
 
-![apache15]()
+![apache15](https://github.com/marcuscanuto/Servidores/blob/main/APACHE15.png)
 
-![apache16]()
+![apache16](https://github.com/marcuscanuto/Servidores/blob/main/APACHE16.png)
 
-
+#
 
 O diretório "sites-available" é uma pasta padrão do servidor web Apache 2 que contém arquivos de configuração de sites disponíveis para serem usados no servidor. Cada arquivo de configuração nessa pasta representa um site disponível que pode ser habilitado ou desabilitado para que o Apache saiba quais sites deve ou não atender.
 
@@ -203,3 +203,31 @@ Quando você instala o servidor Apache2 em seu sistema, dois arquivos são criad
 Para adicionar um novo site ao seu servidor Apache, você pode criar um novo arquivo de configuração nessa pasta, definindo as configurações específicas do seu site, como o nome do host, a porta, o caminho para o diretório raiz, as configurações de segurança e outras configurações relevantes. 
 
 Para criar uma cópia do arquivo "000-default.conf" com um novo nome, por exemplo, "010-canuto.conf", você pode usar o comando `cp 000-default.conf 010-canuto.conf`. Isso criará uma cópia do arquivo de configuração para o seu site com o nome que você escolheu. A partir daí, você pode editar o arquivo para personalizar as configurações do site e habilitá-lo no servidor.
+
+
+![apache17](https://github.com/marcuscanuto/Servidores/blob/main/APACHE17.png)
+
+Para ativar a configuração do site "010-canuto.conf" no servidor Apache, utilize o comando `a2ensite 010-canuto.conf`. Em seguida, reinicie o Apache com o comando `/etc/init.d/apache2 restart` e verifique se a configuração foi aplicada corretamente usando o comando `/etc/init.d/apache2 status`.
+
+![apache18](https://github.com/marcuscanuto/Servidores/blob/main/APACHE18.png)
+
+Por padrão, a configuração "000-default.conf" vem habilitada no Apache. No entanto, se você deseja desabilitar essa configuração, pode utilizar o comando `a2dissite 000-default.conf`. Após executar este comando, reinicie o Apache com o comando `/etc/init.d/apache2 restart` e verifique se as configurações foram aplicadas corretamente com o comando `/etc/init.d/apache2 status`.
+
+
+![apache19](https://github.com/marcuscanuto/Servidores/blob/main/APACHE19.png) 
+
+Após desabilitar a configuração padrão e ativar a nossa configuração personalizada, podemos modificá-la para utilizar o nosso domínio personalizado. Para isso, acessamos o arquivo de configuração "010-canuto.conf" e removemos o símbolo '#' da linha que define o "ServerName".  Em seguida, modificamos a URL para a URL que iremos utilizar no futuro com DNS, que neste caso é  www.canuto.com. Também alteramos o endereço de e-mail do "ServerAdmin" de "webmaster@localhost" para o nosso endereço de e-mail pessoal, no exemplo dado, canuto.marcus@acad.ifma.edu.br. É importante lembrar que estas configurações devem estar de acordo com o domínio e o e-mail utilizado pelo site em questão.
+
+![apache20](https://github.com/marcuscanuto/Servidores/blob/main/APACHE20.png)  
+
+![apache21](https://github.com/marcuscanuto/Servidores/blob/main/APACHE21.png)
+
+Após editar o arquivo de configuração "010-canuto.conf", é necessário reiniciar o servidor Apache com o comando `/etc/init.d/apache2 restart` e verificar seu status com o comando `/etc/init.d/apache2 status`.  
+
+![apache22](https://github.com/marcuscanuto/Servidores/blob/main/APACHE22.png)
+
+### Inserindo site no servidor
+
+Para personalizar a página inicial do Apache, podemos acessar o site https://html5up.net/, onde encontramos diversos modelos de sites em HTML disponíveis para download. Escolha o modelo de sua preferência e faça o download do arquivo compactado.
+
+
