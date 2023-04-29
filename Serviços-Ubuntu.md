@@ -67,7 +67,7 @@ Conexão concluída
 
 
 
-
+# 
 
 
 # Serviço Web - Apache
@@ -169,13 +169,37 @@ Para configurar o parâmetro MaxKeepAliveRequests no arquivo apache2.conf, que d
 
 ![apache10]()
 
+![apache11]()
+
 Dentro do arquivo apache2.conf, podemos encontrar o trecho de código referente ao **<Directory /usr/share>**. Nele, a configuração `Require all granted `permite que todas as requisições tenham acesso ao conteúdo deste diretório. Para negar o acesso a esse diretório, devemos modificar a configuração para `Require all denied`. É importante lembrar que essa configuração pode ser útil em casos em que não queremos que determinados arquivos ou pastas do sistema de arquivos estejam disponíveis através do servidor web.
 
 A configuração "Require all denied" no diretório /usr/share significa que nenhuma solicitação será permitida nesse diretório. O diretório /usr/share é um diretório do sistema que contém arquivos de dados compartilhados entre diferentes aplicativos instalados no sistema. Alguns desses arquivos podem ser críticos para o funcionamento do sistema e não devem ser acessados diretamente pelos usuários ou pelo servidor web. Além disso, permitir o acesso a este diretório pode potencialmente expor informações sensíveis ou permitir a execução de arquivos maliciosos. Portanto, é recomendável negar o acesso a este diretório para aumentar a segurança do sistema.
 
 
-![apache11]()
+![apache12]()
 
-Para aplicar as mudanças que foram feitas na configuração do Apache, você precisa reiniciar o serviço. Para isso, digite o seguinte comando no terminal: `/etc/init.d/apache2 restart`.
+![apache13]()
+
+Para aplicar as mudanças que foram feitas na configuração do Apache, você precisa salvar e reiniciar o serviço. Para reiniciar, digite o seguinte comando no terminal: `/etc/init.d/apache2 restart`.
 
 Depois de reiniciar, você pode verificar se tudo está funcionando corretamente com o comando: `/etc/init.d/apache2 status`. Ele exibirá o status atual do serviço e você poderá verificar se não há erros ou problemas.
+
+Para reiniciar o serviço Apache, digite o comando `sudo /etc/init.d/apache2 restart` no terminal do seu sistema operacional.
+
+![apache14]()
+
+Para verificar o status atual do serviço Apache, digite o comando `sudo /etc/init.d/apache2 status` no terminal do seu sistema operacional. Este comando exibirá se o serviço está em execução ou não.
+
+![apache15]()
+
+![apache16]()
+
+
+
+O diretório "sites-available" é uma pasta padrão do servidor web Apache 2 que contém arquivos de configuração de sites disponíveis para serem usados no servidor. Cada arquivo de configuração nessa pasta representa um site disponível que pode ser habilitado ou desabilitado para que o Apache saiba quais sites deve ou não atender.
+
+Quando você instala o servidor Apache2 em seu sistema, dois arquivos são criados nesse diretório: "000-default.conf" e "default-ssl.conf". Esses arquivos contêm configurações padrão que permitem que você comece a hospedar sites imediatamente após a instalação.
+
+Para adicionar um novo site ao seu servidor Apache, você pode criar um novo arquivo de configuração nessa pasta, definindo as configurações específicas do seu site, como o nome do host, a porta, o caminho para o diretório raiz, as configurações de segurança e outras configurações relevantes. 
+
+Para criar uma cópia do arquivo "000-default.conf" com um novo nome, por exemplo, "010-canuto.conf", você pode usar o comando `cp 000-default.conf 010-canuto.conf`. Isso criará uma cópia do arquivo de configuração para o seu site com o nome que você escolheu. A partir daí, você pode editar o arquivo para personalizar as configurações do site e habilitá-lo no servidor.
