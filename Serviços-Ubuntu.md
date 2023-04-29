@@ -250,7 +250,7 @@ Devemos remover o arquivo downloads já que não vamos mais utilizar. Utilize o 
 
 Para realizar o teste execute o endereço do seu servidor no navegador para ver a página adicionada.
 
-![apache28]()
+![apache28](https://github.com/marcuscanuto/Servidores/blob/main/APACHE28.jpeg)
 
 Apache finalizado.
 
