@@ -346,4 +346,78 @@ Por fim, definiremos um registro A para um host com o nome "www" e o endereço I
 > Salve e reinicie para atualizar as configurações. 
 > `sudo service bind9 restart` - reinicia o bind9
 > `sudo service bind9 status` - verifica status 
+
+
+
+#
+
+
+
+
+A próxima etapa consiste em criar a zona DNS no servidor. Para isso, devemos adicionar a seguinte configuração no arquivo **named.conf.local**:
+
+`zone "canuto.com" {  
+    type master;  
+    file "/etc/bind/db.canuto.com";
+};`
+
+Certifique-se de que o nome do domínio definido na configuração corresponde ao nome do arquivo de zona que você configurou anteriormente. Além disso, é importante garantir que as chaves estejam corretas e escritas sem erros. 
+
+![DNS7](https://github.com/marcuscanuto/Servidores/blob/main/bind7.png)
+
+> Salve e reinicie. 
+
+
+#
+
+
+Para criar a zona reversa do nosso domínio, é necessário copiar o arquivo "db.127" e renomeá-lo para "db.seu_ip_ao_contrario.in-addr.arpa". Por exemplo, se o seu IP for 192.168.2.107, o nome do arquivo será "db.107.2.168.192.in-addr.arpa".
  
+![DNS8](https://github.com/marcuscanuto/Servidores/blob/main/bind8.png)
+
+Vamos modificar o arquivo db.seu_ip_ao_contrario.in-addr.arpa da mesma forma que fizemos com o arquivo db.elvis.com, mas agora aplicando de forma inversa.
+
+**"@ IN NS servidor.canuto.com."** define que o servidor de nomes autoritativo para essa zona é servidor.canuto.com.
+
+**IN PTR servidor.canuto.com.:** define um registro PTR (Pointer) que associa o endereço IP 192.168.2.107 ao nome de domínio servidor.canuto.com.
+
+**107 IN PTR servidor.canuto.com.:** define um registro PTR que associa o endereço IP 192.168.2.107 ao nome de domínio servidor.canuto.com.
+
+**107 IN PTR [www](http://www/).:** define um registro PTR que associa o endereço IP 192.168.2.107 ao nome de domínio [www](http://www/).
+
+![DNS9](https://github.com/marcuscanuto/Servidores/blob/main/bind9.png)
+
+> salve e reinicie o bind9.
+
+É necessário adicionar uma configuração para a zona reversa no arquivo named.conf.local:
+
+ `zone "2.168.192.in-addr.arpa"{  `
+
+ `type master;  `
+
+ `file "/etc/bind/db.2.168.192.in-addr.arpa";  `
+
+ `};`
+
+![DNS10](https://github.com/marcuscanuto/Servidores/blob/main/bind10.png)
+
+> Salve, reinicie e verifique o status.
+
+Para configurarmos um servidor de DNS externo que possa ser consultado pelo nosso servidor quando ele não souber as respostas, vamos editar o arquivo named.conf.options. Nesse arquivo, há uma seção chamada "forwarders" que já está comentada por padrão. Para habilitá-la, basta** remover o caractere de comentário ( # ). Em seguida, adicione o endereço IP do servidor DNS externo que você deseja utilizar como forwarder.** Certifique-se de que está adicionando o endereço IP corretamente e salve as alterações no arquivo.
+
+> Salve e reinicie. 
+
+![DNS11](https://github.com/marcuscanuto/Servidores/blob/main/bind11.png)
+
+Para configurar o seu computador para utilizar o servidor DNS que você acabou de configurar, você precisa editar o arquivo /etc/resolv.conf e adicionar o endereço IP do seu servidor DNS. Isso permitirá que o seu computador consulte o servidor DNS local sempre que precisar resolver nomes de domínio. Lembre-se de que, dependendo da sua distribuição Linux, pode haver diferentes formas de configurar as configurações de rede.
+
+![DNS12](https://github.com/marcuscanuto/Servidores/blob/main/bind12.png)
+
+Para testar podemos utilizar do comando `nslookup ip_ou nslookup ip_dominio`
+
+![DNS13](https://github.com/marcuscanuto/Servidores/blob/main/bind13.png)
+
+
+Teste também pelo seu navegador.
+
+
