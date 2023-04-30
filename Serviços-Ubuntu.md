@@ -256,7 +256,94 @@ Apache finalizado.
 
 
 
+#
 
 
 
+# Serviço DNS
 
+![DNS1](https://github.com/marcuscanuto/Servidores/blob/main/bind.png)
+
+DNS (Domain Name System) é um serviço que traduz nomes de domínio legíveis por humanos, como exemplo.com, em endereços IP numéricos, como 192.0.2.1, que são usados pelos computadores para se comunicar uns com os outros na Internet. Quando um usuário digita um nome de domínio em seu navegador, o navegador faz uma solicitação ao servidor DNS para obter o endereço IP correspondente. O servidor DNS, por sua vez, responde com o endereço IP correto, permitindo que o navegador se conecte ao servidor da web e carregue o site. O DNS é fundamental para o funcionamento da Internet, pois permite que os usuários acessem sites e serviços usando nomes de domínio fáceis de lembrar em vez de endereços IP complexos.
+
+### Baixando e instalando
+
+Uma maneira de baixar e instalar o BIND9, que é um software de servidor DNS de código aberto, é através da digitação do seguinte comando no terminal: `apt install bind9 bind9-utils bind9-doc`. Esse comando instalará o BIND9 juntamente com seus utilitários e documentação associados.
+
+O pacote **bind9** contém todos os arquivos necessários para instalar e executar o servidor DNS BIND9. Isso inclui os arquivos de configuração que permitem personalizar as configurações do servidor, bem como os pacotes e executáveis necessários para executar o servidor de DNS BIND9 com segurança e estabilidade.
+
+O pacote **bind9-utils** contém utilitários e ferramentas adicionais relacionados ao BIND9, que oferecem recursos avançados para os usuários e administradores de DNS. O utilitário "dig" permite realizar consultas de DNS, enquanto o utilitário "nslookup" permite realizar resolução de nomes de domínio, entre outros. Essas ferramentas ajudam na solução de problemas e na administração de servidores de DNS.
+
+O pacote **bind9-doc** contém documentação e manuais detalhados relacionados ao BIND9. Isso inclui o manual do usuário, manual do administrador e documentação técnica. Essa documentação ajuda os usuários e administradores a entender melhor o funcionamento do BIND9, a configurar e personalizar as configurações do servidor, além de solucionar problemas relacionados ao DNS.
+
+#
+
+Podemos encontrar **os arquivos de configuração** no caminho `/etc/bind`
+
+![DNS2](https://github.com/marcuscanuto/Servidores/blob/main/bind2.png)
+
+Os arquivos "db.0", "db.255", "db.empty", "db.local" e "db.root" são arquivos de zona que contêm informações básicas sobre os endereços IP e nomes de domínio e são usados como modelos para a criação de novas zonas de DNS. Por exemplo, o arquivo "db.local" contém um modelo de zona para nomes de domínio que não são usados na Internet e são usados apenas em redes locais.
+
+O arquivo "named.conf.default-zones" é um arquivo de configuração que define as zonas de DNS padrão que devem ser criadas automaticamente pelo BIND9. Essas zonas incluem a zona "localhost" e a zona "127.in-addr.arpa", que são usadas para resolver nomes de domínio para endereços IP localmente.
+
+O arquivo "named.conf.options" é um arquivo de configuração que contém opções de configuração gerais para o servidor BIND9. Essas opções incluem configurações de cache, limites de consultas, segurança e outras configurações relacionadas ao desempenho e segurança do servidor de DNS.
+
+O arquivo "named.conf.local" é um arquivo de configuração que contém informações específicas sobre as zonas de DNS que o servidor BIND9 deve hospedar. Essas informações incluem nomes de domínio, endereços IP e servidores de nomes autoritativos que são responsáveis pela zona.
+
+O arquivo "named.conf" é o arquivo de configuração principal do servidor BIND9 e inclui outros arquivos de configuração e define as configurações globais do servidor.
+
+O arquivo "named.rfc1912.zones" é um arquivo de configuração que define as zonas de DNS que são sugeridas pela RFC 1912 para uso em redes locais. Essas zonas incluem a zona "0.in-addr.arpa" e a zona "255.in-addr.arpa", que são usadas para resolver endereços IP especiais.
+
+O arquivo "named.conf.local.dpkg-dist" é um arquivo de configuração de backup que é criado durante a instalação do BIND9. Ele contém as configurações padrão para o arquivo "named.conf.local".
+
+O arquivo "bind.keys" contém as chaves de assinatura de zona usadas para validar as respostas DNSSEC (DNS Security Extensions) que são recebidas pelo servidor de DNS BIND9. Essas chaves são usadas para garantir a autenticidade e integridade das informações de DNS que são transmitidas pela Internet.
+
+
+Você pode acessar o arquivo de log do servidor de DNS BIND9 usando o comando `journalctl -u named.service`. Esse comando exibe o registro do serviço "named" que é usado pelo BIND9, permitindo que você visualize as mensagens de log do servidor de DNS. Com isso, você pode monitorar o desempenho do servidor, diagnosticar problemas e solucionar erros.
+
+![DNS3](https://github.com/marcuscanuto/Servidores/blob/main/bind3.png)
+
+#
+
+### Configurando Bind9
+
+Para criar um novo arquivo de zona de DNS para o domínio "canuto.com", é possível copiar o arquivo de zona padrão "db.local" e renomeá-lo como "db.canuto.com" usando o comando `cp nome do arquivo nome_do_novo_arquivo`. Com esse comando, você está fazendo uma cópia do arquivo de zona existente e dando um novo nome a ele, que corresponde ao nome do domínio que você deseja configurar. Esse novo arquivo de zona pode ser modificado com as informações específicas do domínio "canuto.com" que você deseja hospedar no servidor DNS BIND9.
+
+![DNS4](https://github.com/marcuscanuto/Servidores/blob/main/bind4.png)
+
+Entre no arquivo para realizar a configuração.
+
+![DNS5](https://github.com/marcuscanuto/Servidores/blob/main/bind5.png)
+
+
+O TTL (Time-to-Live) é um valor que define quanto tempo a cache do servidor mantém as informações de um domínio antes de atualizá-las. Esse valor não deve ser alterado a menos que necessário.
+
+Já o registro SOA (Start of Authority) da zona contém informações de autoridade, como o nome do servidor primário (por padrão, o localhost) e o endereço de e-mail do administrador (geralmente configurado como root.localhost). Nesse caso, vamos alterar essas informações para **servidor.canuto.com** e **root.canuto.com**.
+
+As outras configurações presentes no registro SOA, como o serial, refresh, retry, expire e negative cache TTL, não precisam ser alteradas no momento.
+
+
+Nas próximas linhas, faremos algumas modificações na zona DNS. A primeira mudança será definir o nome do servidor DNS como "canuto.com" para o domínio raiz, representado pelo "@", através da linha "@ IN NS canuto.com".
+
+Em seguida, definiremos o endereço IPv4 do servidor DNS como "192.168.2.107" com a linha "IN A 192.168.2.107".
+
+Também criaremos um registro A para um host com o nome "servidor" e o endereço IPv4 correspondente "192.168.2.107" através da linha "servidor IN A 192.168.2.107".
+
+Por fim, definiremos um registro A para um host com o nome "www" e o endereço IPv4 correspondente "192.168.2.107" com a linha "www IN A 192.168.2.107".
+
+**"@ IN NS canuto.com."** define que o servidor DNS para o domínio raiz (representado por "@") é "elvis.com".
+
+**"IN A 192.168.2.107"** especifica o endereço IPv4 do servidor DNS como "192.168.43.227".
+
+"servidor IN A 192.168.2.107" cria um registro A para o host com o nome "servidor" e o endereço IPv4 correspondente "192.168.43.227".
+
+"www IN A 192.168.2.107" cria um registro A para o host com o nome "www" e o endereço IPv4 correspondente "192.168.43.227".
+
+> Para que o DNS seja capaz de direcionar os nomes de domínio para seus respectivos endereços IP, é necessário especificar o endereço IP do servidor em que o DNS está sendo configurado. Portanto, é importante garantir que o endereço IP informado seja o correto e corresponda ao servidor DNS que está sendo utilizado.
+
+![DNS6](https://github.com/marcuscanuto/Servidores/blob/main/bind6.png)
+
+> Salve e reinicie para atualizar as configurações. 
+> `sudo service bind9 restart` - reinicia o bind9
+> `sudo service bind9 status` - verifica status 
+ 
