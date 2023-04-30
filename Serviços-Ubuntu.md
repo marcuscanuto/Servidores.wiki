@@ -373,7 +373,7 @@ Certifique-se de que o nome do domínio definido na configuração corresponde a
 
 Para criar a zona reversa do nosso domínio, é necessário copiar o arquivo "db.127" e renomeá-lo para "db.seu_ip_ao_contrario.in-addr.arpa". Por exemplo, se o seu IP for 192.168.2.107, o nome do arquivo será "db.107.2.168.192.in-addr.arpa".
  
-![DNS8](https://github.com/marcuscanuto/Servidores/blob/main/bind8.png)
+![DNS8 errata](https://github.com/marcuscanuto/Servidores/blob/main/bind8.png)
 
 Vamos modificar o arquivo db.seu_ip_ao_contrario.in-addr.arpa da mesma forma que fizemos com o arquivo db.elvis.com, mas agora aplicando de forma inversa.
 
