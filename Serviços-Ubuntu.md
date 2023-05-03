@@ -535,6 +535,190 @@ Verificando o pdf pelo nosso servidor.
 ![ftp13](https://github.com/marcuscanuto/Servidores/blob/main/FTP120.png)
 
 
+# Samba
+
+O Samba é um software livre que fornece serviços de compartilhamento de arquivos e impressoras em redes com sistemas operacionais diferentes. Ele permite que dispositivos com sistemas operacionais Windows, macOS e Linux possam compartilhar pastas e arquivos em uma rede, utilizando o protocolo SMB/CIFS (Server Message Block/Common Internet File System).
+
+Além do compartilhamento de arquivos, o Samba também permite o compartilhamento de impressoras em rede e pode ser integrado a um diretório LDAP ou a um Active Directory para autenticação de usuários e grupos. O Samba é uma ferramenta poderosa para facilitar a comunicação e o compartilhamento de recursos em uma rede de computadores.
+
+
+### Instalando o Samba
+
+`Utilize o comando apt install samba samba-common`
+
+### Configurando o Samba
+
+**Um breve resumo**
+
+As seções do arquivo smb.conf são utilizadas para definir diferentes conjuntos de configurações que afetam diferentes áreas ou recursos do servidor Samba.
+
+A seção [global] é a principal seção do arquivo smb.conf e contém as configurações que afetam todo o servidor Samba. As configurações dentro desta seção são aplicadas globalmente, ou seja, afetam todos os compartilhamentos e usuários.
+
+A seção [homes] é usada para definir as configurações que afetam as pastas home de cada usuário. Essas configurações são aplicadas apenas para o diretório home de cada usuário.
+
+A seção [printers] é usada para configurar e gerenciar as impressoras na rede. As configurações dentro desta seção afetam todos os recursos de impressão compartilhados na rede.
+
+A seção [QualquerNome] é uma seção personalizada, onde é possível definir configurações específicas e informações adicionais sobre um compartilhamento personalizado. Esta seção é usada para definir e configurar compartilhamentos personalizados que não se enquadram nas outras seções padrão.
+
+
+# 
+
+netbios name: Define o nome do servidor na rede. Isso é útil para identificar e acessar o servidor de outros dispositivos na rede.
+
+workgroup: Define o nome do grupo de trabalho ou domínio ao qual o servidor pertence. Isso é importante para garantir a compatibilidade com outros dispositivos na rede.
+
+server string: Define uma string de descrição do servidor que é exibida para os usuários que acessam o servidor. Isso é útil para identificar e diferenciar o servidor de outros dispositivos na rede.
+
+security: Define o modo de segurança que será utilizado pelo servidor Samba. No caso do nosso exemplo, definimos o modo de segurança de usuário, que exige autenticação para acessar o compartilhamento.
+
+path: Define o caminho para o diretório que será compartilhado. Isso é importante para garantir que o compartilhamento esteja apontando para o diretório correto.
+
+guest ok: Permite que usuários não autenticados acessem o compartilhamento. Essa configuração é útil para permitir que usuários convidados possam acessar o compartilhamento sem a necessidade de autenticação.
+
+browseable: Permite que o compartilhamento seja listado pelos clientes. Isso é útil para permitir que os usuários vejam e acessem o compartilhamento na rede.
+
+writeable: Permite que os usuários possam escrever arquivos no compartilhamento. Essa configuração é útil para permitir que os usuários possam salvar e compartilhar arquivos no compartilhamento.
+
+printable: Permite a impressão de arquivos do compartilhamento. Essa configuração é útil para permitir que os usuários possam imprimir arquivos diretamente do compartilhamento.
+
+create mask: Define as permissões dos arquivos criados pelos usuários no compartilhamento. Essa configuração é importante para garantir que os usuários possam acessar e editar os arquivos criados no compartilhamento de acordo com as permissões corretas.
+
+#
+
+Para obter uma compreensão mais abrangente, tente combinar os significados de cada número.
+
+**0000:** Nenhum acesso para o usuário proprietário, nenhum acesso para o grupo proprietário e nenhum acesso para outros usuários.  
+**0001:** Permissão de execução para outros usuários.  
+**0002:** Permissão de escrita para outros usuários.  
+**0003:** Permissão de escrita e execução para outros usuários.  
+**0004:** Permissão de leitura para outros usuários.  
+**0005:** Permissão de leitura e execução para outros usuários.  
+**0006:** Permissão de leitura e escrita para outros usuários.  
+**0007:** Permissão de leitura, escrita e execução para outros usuários.  
+**0010:** Permissão de execução para o grupo proprietário.  
+**0020:** Permissão de escrita para o grupo proprietário.  
+**0030:** Permissão de escrita e execução para o grupo proprietário.  
+**0040:** Permissão de leitura para o grupo proprietário.  
+**0050:** Permissão de leitura e execução para o grupo proprietário.  
+**0060:** Permissão de leitura e escrita para o grupo proprietário.  
+**0070:** Permissão de leitura, escrita e execução para o grupo proprietário.  
+**0100:** Permissão de execução para o proprietário do arquivo.  
+**0200:** Permissão de escrita para o proprietário do arquivo.  
+**0300:** Permissão de escrita e execução para o proprietário do arquivo.  
+**0400:** Permissão de leitura para o proprietário do arquivo.  
+**0500:** Permissão de leitura e execução para o proprietário do arquivo.  
+**0600:** Permissão de leitura e escrita para o proprietário do arquivo.  
+**0700:** Permissão de leitura, escrita e execução para o proprietário do arquivo.  
+
+**"force create mode":** Esta opção força as permissões dos arquivos criados pelos usuários no compartilhamento, garantindo que as permissões corretas sejam aplicadas aos arquivos.
+  
+**"Comment":** Esta opção permite definir um comentário descritivo sobre o compartilhamento, tornando mais fácil para os usuários identificarem o objetivo do compartilhamento.  
+**"valid users":** Esta opção permite especificar uma lista de usuários autorizados a acessar o compartilhamento, com a opção "%U" permitindo acesso para todos os usuários.  
+
+**"hosts allow":** Esta opção permite definir uma lista de hosts ou sub-redes que têm permissão para acessar o compartilhamento.  
+
+**"read only":** Esta opção define se o compartilhamento é somente leitura ou não, permitindo que os usuários possam ou não editar os arquivos 
+compartilhados.  
+
+**"directory mask":** Esta opção define as permissões dos diretórios criados pelos usuários no compartilhamento, garantindo que os usuários tenham o acesso necessário aos diretórios.  
+
+**"print ok":** Esta opção permite que as impressoras sejam compartilhadas no compartilhamento, tornando-as disponíveis para os usuários que têm acesso.
+
+
+
+
+
+
+#
+
+
+Antes de prosseguirmos com a configuração, é recomendável fazer uma cópia de backup do arquivo de configuração smb.conf que está localizado na pasta /etc/samba. Para fazer isso, utilize o comando "cp" para copiar o arquivo para um local seguro, como uma pasta de backup. Dessa forma, caso ocorra algum erro ou problema durante a configuração, você poderá restaurar facilmente as configurações anteriores do arquivo de backup. `cp smb.conf nome do backup`
+
+Apague todas as configurações do arquivo **smb.conf**. pode utilizar `ctrl + k` para apagar as linhas.
+
+As configurações que iremos colocar no smb.conf são essas : 
+
+`[global]  `
+
+`netbios name = usuarioftp1  `
+
+`workgroup = usuarioftp1  `
+
+`server string = Servidor Alunos  `
+
+`security = user  `
+
+
+`[public]  `
+
+`path = /home/samba  `
+
+`guest ok = yes  `
+
+`browseable = yes  `
+
+`writeable = yes  `
+
+`printable = no  `
+
+`create mask = 0777  `
+
+`force create mode = 0777  `
+
+
+`[printers]  `
+
+`comment = Compartilhando as Impressoras  `
+
+`print ok = yes  `
+
+`guest ok = yes  `
+
+`path = /var/spool/samba  `
+
+
+`[canuto]  `
+
+`Comment = Diretórios dos alunos  `
+
+`path = /etc/samba/canuto  `
+
+`valid users = usuarioftp1  `
+
+`create mask = 0777  `
+
+`force create mode = 0777  `
+
+`read only = no`  
+
+
+
+
+![smbd1](https://github.com/marcuscanuto/Servidores/blob/main/samba1.png)
+
+Feito a configuração salve e reinicie o serviço com os comandos `systemctl restart smbd` para reiniciar e `systemctl status para verificar o status`
+
+
+![smbd2](https://github.com/marcuscanuto/Servidores/blob/main/samba2.png)
+
+Nesta etapa, vamos criar as pastas que foram listadas nas configurações e definir as permissões necessárias para que elas possam ser acessadas. Primeiramente, criamos a pasta "canuto" utilizando o comando `mkdir nome_da_pasta`. Em seguida, listamos as permissões da pasta utilizando o comando `ls -l`. Depois, alteramos o usuário da pasta para "usuárioftp1" utilizando o comando `chown usuário:grupo_do_usuário pasta`. Por fim, utilizamos o comando `chmod 777 pasta` para alterar as permissões da pasta, permitindo que ela seja totalmente aberta. É importante ressaltar que essa ação pode gerar falhas de segurança, portanto, é necessário ter cuidado ao conceder permissões totais às pastas.
+
+feito a configuração deverá aparecer dessa forma:
+
+![smbd3](https://github.com/marcuscanuto/Servidores/blob/main/samba3.png)
+
+Para adicionar um novo usuário, utilize o comando `adduser nome_do_usuário`. É necessário fornecer uma senha segura para o novo usuário e preencher as informações solicitadas. Após a criação do usuário, é possível configurar suas permissões e grupos de acesso utilizando os comandos apropriados. É importante ter em mente que a criação de um novo usuário deve ser feita com cuidado e com atenção às políticas de segurança do sistema.
+
+O samba já está pronto e podemos enviar arquivos para o servidor. Acesse no seu gerenciador de arquivo com `\\endereço_do_seu_servidor` faça o login com usuário e a senha.
+
+![smbd4](https://github.com/marcuscanuto/Servidores/blob/main/samba4.jpeg) 
+
+
+Verificando arquivo no servidor 
+
+
+![smbd5](https://github.com/marcuscanuto/Servidores/blob/main/samba5.png) 
+
 
 
 
