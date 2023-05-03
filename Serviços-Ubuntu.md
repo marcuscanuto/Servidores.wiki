@@ -277,28 +277,36 @@ Já para instalar o MySQL, basta utilizar o comando `apt install MySQL-server`, 
 
 Após a instalação do PHP, é necessário reiniciar os serviços do Apache2 para que as alterações tenham efeito. Isso pode ser feito por meio do comando `systemctl restart apache2`, que reinicia o servidor Apache2 e aplica as alterações feitas no PHP. Dessa forma, o servidor estará pronto para executar scripts PHP e servir páginas web dinâmicas e interativas.
 
-![mysql1]()
+![mysql1](https://github.com/marcuscanuto/Servidores/blob/main/mysql1.png)
 
 
 Para criar um diretório para arquivos PHP em um servidor, é necessário acessar a pasta "/var/www/html" por meio do comando "cd /var/www/html" e criar uma nova pasta chamada "php" usando o comando "mkdir php". Em seguida, é preciso acessar essa nova pasta usando o comando "cd php" e criar um arquivo chamado "index.php" usando o comando "touch index.php".
 
 Para editar o arquivo "index.php", pode-se usar o comando "nano index.php" e adicionar o código desejado. Esse código irá definir o conteúdo da página web que será exibido no navegador quando o arquivo "index.php" for acessado. Com esses passos, será possível criar e editar arquivos PHP em um servidor web.
 
-![mysql2]()
+![mysql2](https://github.com/marcuscanuto/Servidores/blob/main/mysql2.png)
 
 Após seguir os passos anteriores para criar um diretório para arquivos PHP em um servidor, é possível acessar o servidor pelo navegador da web. Para fazer isso, é necessário inserir o endereço IP do servidor na barra de endereço do navegador, seguido por "/php".
 
-![mysql3]()
+![mysql3](https://github.com/marcuscanuto/Servidores/blob/main/mysql3.jpeg)
 
 
 Também é possível configurar o PHP no arquivo de configuração do servidor. Para isso, é preciso abrir o arquivo "php.ini" usando o editor de texto "nano" e especificar as configurações desejadas. O arquivo "php.ini" está localizado no diretório "/etc/php/VERSÃO/apache2", onde "VERSÃO" refere-se à versão do PHP instalada no servidor.
 
-![mysql4]()
+![mysql4](https://github.com/marcuscanuto/Servidores/blob/main/mysql4.png)
 
 
+Depois de concluir a instalação do MySQL, é recomendável realizar algumas configurações iniciais. Para isso, é possível utilizar o comando `mysql_secure_installation`.
 
+Para verificar se o MySQL está funcionando corretamente, podemos utilizar o comando `systemctl status mysql` para visualizar o status do serviço. Assim, é possível garantir que tudo esteja em ordem e pronto para ser utilizado.
 
+![mysql5](https://github.com/marcuscanuto/Servidores/blob/main/mysql5.png)
 
+Vamos adicionar o PhpMyAdmin à nossa instalação, o que pode ser feito com o comando `apt install phpmyadmin`. Após a conclusão da instalação, reiniciamos o servidor Apache com o comando `systemctl restart apache2`.
+
+Depois disso, é só acessar o menu de configuração - Por exemplo, em endereço_do_servidor/phpmyadmin - e pronto! Agora é possível utilizar o PhpMyAdmin para gerenciar o banco de dados MySQL de forma mais fácil e intuitiva.
+
+![mysql6](https://github.com/marcuscanuto/Servidores/blob/main/mysql6.png)
 
 
 # Serviço DNS
@@ -460,5 +468,10 @@ Para testar podemos utilizar do comando `nslookup ip_ou nslookup ip_dominio`
 
 
 Teste também pelo seu navegador.
+
+
+
+# FTP
+
 
 
