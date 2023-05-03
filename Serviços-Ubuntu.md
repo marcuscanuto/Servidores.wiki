@@ -298,6 +298,9 @@ Também é possível configurar o PHP no arquivo de configuração do servidor. 
 
 
 
+
+
+
 # Serviço DNS
 
 ![DNS1](https://github.com/marcuscanuto/Servidores/blob/main/bind.png)
