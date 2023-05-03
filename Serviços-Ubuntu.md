@@ -259,6 +259,44 @@ Apache finalizado.
 #
 
 
+# MySQL e PHP
+
+O **MySQL** é um sistema de gerenciamento de banco de dados relacional (RDBMS) de código aberto. Ele utiliza a linguagem SQL (Structured Query Language) para gerenciar o armazenamento, organização e recuperação de dados em bancos de dados relacionais. O MySQL é amplamente utilizado em aplicações web, como sites e sistemas de gerenciamento de conteúdo, por sua eficiência, escalabilidade e confiabilidade. Ele suporta vários sistemas operacionais, incluindo Linux, Windows e Mac OS, e oferece uma ampla gama de recursos avançados, como replicação de dados, clustering e particionamento de tabelas. O MySQL é mantido e desenvolvido pela Oracle Corporation e é um dos bancos de dados mais populares e amplamente utilizados em todo o mundo.
+
+
+O PHP é uma linguagem de programação de código aberto amplamente utilizada para desenvolvimento web. Ela é especialmente adequada para criar aplicativos dinâmicos e interativos que se comunicam com bancos de dados. O PHP é executado no lado do servidor e pode ser incorporado em HTML para criar páginas da web dinâmicas. Ele oferece muitos recursos avançados, como gerenciamento de sessões, acesso a bancos de dados, criptografia de dados e manipulação de arquivos. O PHP é compatível com uma ampla gama de servidores web, incluindo Apache, Nginx e IIS, e é compatível com muitos bancos de dados, incluindo MySQL, PostgreSQL e SQLite. O PHP é mantido e desenvolvido por uma comunidade ativa de desenvolvedores em todo o mundo e é uma das linguagens de programação mais populares para desenvolvimento web.
+
+###  Instalação 
+
+
+Para instalar o PHP em um servidor, é necessário usar o comando `apt-get install php libapache2-mod-php`, que instala o pacote de instalação da linguagem PHP, bem como o módulo libapache2-mod-php do Apache, que permite que o servidor Apache interprete e execute scripts PHP.
+
+Já para instalar o MySQL, basta utilizar o comando `apt install MySQL-server`, que fará o download e a instalação do servidor MySQL em seu servidor. Com essas etapas concluídas, será possível começar a criar aplicativos web dinâmicos e interativos usando PHP e MySQL.
+
+###  Configurando
+
+Após a instalação do PHP, é necessário reiniciar os serviços do Apache2 para que as alterações tenham efeito. Isso pode ser feito por meio do comando `systemctl restart apache2`, que reinicia o servidor Apache2 e aplica as alterações feitas no PHP. Dessa forma, o servidor estará pronto para executar scripts PHP e servir páginas web dinâmicas e interativas.
+
+![mysql1]()
+
+
+Para criar um diretório para arquivos PHP em um servidor, é necessário acessar a pasta "/var/www/html" por meio do comando "cd /var/www/html" e criar uma nova pasta chamada "php" usando o comando "mkdir php". Em seguida, é preciso acessar essa nova pasta usando o comando "cd php" e criar um arquivo chamado "index.php" usando o comando "touch index.php".
+
+Para editar o arquivo "index.php", pode-se usar o comando "nano index.php" e adicionar o código desejado. Esse código irá definir o conteúdo da página web que será exibido no navegador quando o arquivo "index.php" for acessado. Com esses passos, será possível criar e editar arquivos PHP em um servidor web.
+
+![mysql2]()
+
+Após seguir os passos anteriores para criar um diretório para arquivos PHP em um servidor, é possível acessar o servidor pelo navegador da web. Para fazer isso, é necessário inserir o endereço IP do servidor na barra de endereço do navegador, seguido por "/php".
+
+![mysql3]()
+
+
+Também é possível configurar o PHP no arquivo de configuração do servidor. Para isso, é preciso abrir o arquivo "php.ini" usando o editor de texto "nano" e especificar as configurações desejadas. O arquivo "php.ini" está localizado no diretório "/etc/php/VERSÃO/apache2", onde "VERSÃO" refere-se à versão do PHP instalada no servidor.
+
+![mysql4]()
+
+
+
 
 # Serviço DNS
 
