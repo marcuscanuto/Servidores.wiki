@@ -489,41 +489,50 @@ Execute o comando `apt install proftpd`
 
 Antes de fazer a configuração, vamos acessar o arquivo /etc/proftpd/proftpd.conf. Nele, vamos alterar o nome do servidor de "Debian" para "canuto"
 
-![ftp3]()
+![ftp3](https://github.com/marcuscanuto/Servidores/blob/main/FTP3.png)
 
 Em seguida, vamos alterar a configuração "ShowSymLinks" para "off". Essa configuração determina se os links do sistema serão visíveis ou não para o usuário. Nesse caso, queremos que eles não sejam visíveis.
 
-![ftp4]()
+![ftp4](https://github.com/marcuscanuto/Servidores/blob/main/FTP4.png)
 
 Vamos agora descomentar as configurações "DefaultRoot~" e "RequireValidShell off". A configuração "DefaultRoot" define o diretório inicial padrão para o usuário FTP após o login. No nosso caso, o sinal "~" representa o diretório home do usuário, o que significa que, após o login, o usuário será direcionado para o seu diretório home no servidor. Já a configuração "RequireValidShell off" define se usuários com um shell inválido podem fazer login no servidor FTP. Neste caso, definimos o valor como "off", o que permite que qualquer usuário faça login, mesmo que o shell listado em /etc/passwd seja inválido.
 
-![ftp5]()
+![ftp5](https://github.com/marcuscanuto/Servidores/blob/main/FTP5.png)
 
 No final do arquivo de configuração /etc/proftpd/proftpd.conf, vamos adicionar as seguintes configurações: TransferRate RETR 30:100 e RootLogin Off. A configuração TransferRate RETR 30:100 define o limite de taxa de transferência de download para os arquivos, com um intervalo de 30 a 100 KB/s. Já a configuração RootLogin Off desabilita o login de usuários com o usuário root, o que aumenta a segurança do servidor.
 
-![ftp6]()
+![ftp6](https://github.com/marcuscanuto/Servidores/blob/main/FTP6.png)
 
 Para reiniciar o serviço, utilize o comando `systemctl restart proftpd` e para verificar o status do serviço utilize o comando `systemctl status proftpd`
 
-![ftp7]()
+![ftp7](https://github.com/marcuscanuto/Servidores/blob/main/FTP7.png)
 
 Para utilizar o FTP, precisamos criar um usuário. Para fazer isso, utilizamos o comando adduser seguido do nome de usuário desejado. Em seguida, é necessário definir uma senha para esse usuário. É importante não esquecer a senha, pois ela será necessária para fazer login no FTP com esse usuário.
 
-![ftp8]()
+![ftp8](https://github.com/marcuscanuto/Servidores/blob/main/FTP8.png)
 
 Depois de criar o usuário, será exibido um formulário opcional que pode ser preenchido ou pulado pressionando Enter. Em seguida, é necessário modificar o arquivo /etc/passwd para mudar a pasta do usuário criado para /home/usuarioftp1/ftp e o shell para /usr/sbin/nologin. É importante ter cuidado ao modificar essa configuração, pois pode resultar na perda de acesso ao servidor. Lembre-se de modificar somente o usuário que foi criado e foi especificado anteriormente o valor "RequireValidShell off".
 
-Agora, vamos criar a pasta "ftp" dentro da pasta do usuário "usuarioftp1", que definimos anteriormente como "/home/usuarioftp/ftp". Para isso, navegue até a pasta "/home" e depois para a pasta do usuário "usuarioftp". Já dentro desta pasta, digite o comando "mkdir ftp" para criar a pasta "ftp". Feito isso salve e reinicie.
+![ftp9](https://github.com/marcuscanuto/Servidores/blob/main/FTP9.png)
 
-![ftp9]()
+Agora, vamos criar a pasta "ftp" dentro da pasta do usuário "usuarioftp1", que definimos anteriormente como "/home/usuarioftp1/ftp". Para isso, navegue até a pasta "/home" e depois para a pasta do usuário "usuarioftp1". Já dentro desta pasta, digite o comando "mkdir ftp" para criar a pasta "ftp". Feito isso salve e reinicie.
+
+![ftp10](https://github.com/marcuscanuto/Servidores/blob/main/FTP10.png)
 
 Agora, é necessário alterar as permissões da pasta recém-criada usando os comandos chown usuarioftp1:usuarioftp1 ftp e chmod 770 ftp. O primeiro comando muda o proprietário da pasta "ftp" para o usuário "usuarioftp1", uma vez que a pasta foi criada com o usuário "root" e, portanto, somente o usuário "root" tinha permissões sobre ela. Já o segundo comando modifica as permissões de acesso à pasta "ftp". O número "770" representa as permissões para o proprietário, o grupo proprietário e outros usuários, respectivamente. No primeiro dígito, "7" define as permissões do proprietário do arquivo, permitindo que o usuário "usuarioftp1" possa ler, gravar e executar. O segundo dígito também é "7", que define as permissões do grupo proprietário com as mesmas permissões do proprietário. No terceiro dígito, "0" define que os outros usuários não têm permissão de leitura, gravação ou execução.
 
 
-![ftp10]()
+
+![ftp11](https://github.com/marcuscanuto/Servidores/blob/main/FTP11.png)
 
 
-Agora é possível conectar ao servidor FTP criado. Para se conectar, digite a URL ftp://ip_do_seu_servidor na página de "outros dispositivos" do gerenciador de arquivos. 
+Agora é possível conectar ao servidor FTP criado. Para se conectar, digite a URL ftp://ip_do_seu_servidor na página de "outros dispositivos" no gerenciador de arquivos. 
+
+![ftp12](https://github.com/marcuscanuto/Servidores/blob/main/FTP100.png)
+
+Verificando o pdf pelo nosso servidor.
+
+![ftp13](https://github.com/marcuscanuto/Servidores/blob/main/FTP120.png)
 
 
 
