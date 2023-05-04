@@ -259,7 +259,7 @@ Apache finalizado.
 #
 
 
-# MySQL e PHP
+# MySQL, PHP e phpMyAdmin
 
 O **MySQL** é um sistema de gerenciamento de banco de dados relacional (RDBMS) de código aberto. Ele utiliza a linguagem SQL (Structured Query Language) para gerenciar o armazenamento, organização e recuperação de dados em bancos de dados relacionais. O MySQL é amplamente utilizado em aplicações web, como sites e sistemas de gerenciamento de conteúdo, por sua eficiência, escalabilidade e confiabilidade. Ele suporta vários sistemas operacionais, incluindo Linux, Windows e Mac OS, e oferece uma ampla gama de recursos avançados, como replicação de dados, clustering e particionamento de tabelas. O MySQL é mantido e desenvolvido pela Oracle Corporation e é um dos bancos de dados mais populares e amplamente utilizados em todo o mundo.
 
