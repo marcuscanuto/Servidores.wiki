@@ -806,3 +806,29 @@ Depois de instalado, para acessar o serviço do Monitorix, é necessário digita
 
 
 ![monitorix1](https://github.com/marcuscanuto/Servidores/blob/main/monitorix.png)
+
+
+
+
+# Webmin
+
+
+O Webmin é uma interface de gerenciamento de sistema baseada na web para sistemas operacionais baseados em Unix. Ele permite que os usuários administrem facilmente o sistema operacional, além de outras aplicações, como o Apache, o PHP, o MySQL e muitas outras, através de uma interface gráfica amigável e intuitiva. Com o Webmin, os usuários podem gerenciar usuários, grupos, serviços de rede, configurações de segurança e muito mais. Ele é uma ferramenta poderosa para administradores de sistemas que desejam gerenciar seus servidores de forma eficiente e fácil.
+
+
+# 
+
+### Instalando
+
+Para instalar o Webmin, siga os seguintes passos: em primeiro lugar, utilize o comando `curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh` para baixar o script. Em seguida, execute o comando `sh setup-repos.sh### ` no terminal. Por fim, rode o comando `apt-get install webmin` no terminal para concluir a instalação. 
+
+
+### Acessando o webmin 
+
+Para acessar o Webmin, você pode abrir um navegador web e digitar o endereço IP do seu servidor seguido de ":10000" na barra de endereço. Por exemplo, se o endereço IP do seu servidor for 192.168.0.100, você pode acessar o Webmin digitando "https://192.168.2.107:10000/" na barra de endereço do seu navegador. Lembre-se de adicionar "https://" antes do endereço IP para garantir que a conexão seja segura. Em seguida, você será redirecionado para a página de login do Webmin, onde poderá inserir suas credenciais de login para acessar o painel de controle do Webmin.
+
+![webmin1](https://github.com/marcuscanuto/Servidores/blob/main/webmin1.png)
+
+![webmin2](https://github.com/marcuscanuto/Servidores/blob/main/webmin2.jpeg)
+
+
