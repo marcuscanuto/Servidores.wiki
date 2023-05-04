@@ -831,4 +831,60 @@ Para acessar o Webmin, você pode abrir um navegador web e digitar o endereço I
 
 ![webmin2](https://github.com/marcuscanuto/Servidores/blob/main/webmin2.jpeg)
 
+# 
 
+# Squid
+
+O Squid é um servidor proxy de cache de internet que ajuda a melhorar a velocidade e a eficiência de uma rede, reduzindo a largura de banda necessária para acessar sites da web e otimizando o desempenho do tráfego da web. Ele funciona interceptando solicitações de clientes da rede e, em seguida, armazenando em cache os dados das solicitações para acelerar o acesso posterior. O Squid também pode ser usado para filtrar conteúdo da web e aplicar regras de acesso, permitindo que os administradores de rede controlem o acesso à Internet em uma organização. Ele é amplamente utilizado em empresas, escolas e outras instituições que precisam de uma solução de cache de internet escalável e eficiente.
+
+# 
+
+### Instalando o Squid
+
+utilize o comando `apt install squid`
+
+### Configurando squid
+
+Antes de realizar a configuração do SQUID, é importante fazer um backup do arquivo de configuração original. O SQUID possui uma documentação bastante completa, portanto, caso haja dúvidas sobre algum parâmetro de configuração, é recomendável consultar a documentação. Neste guia, vamos focar na instalação do serviço. `cp /etc/squid/squid.conf /etc/squid/squid.conf.bkp` Após fazer o backup do arquivo de configuração original, é possível acessá-lo usando o comando "nano /etc/squid/squid.conf".
+
+Já que fizemos o backup do arquivo de configuração do SQUID, podemos limpar o arquivo com segurança, usando o comando "echo" para escrever um "0" no arquivo e substituir todo o conteúdo anterior. O comando completo é `echo "0" > /etc/squid/squid.conf`.
+
+coloque a seguinte configuração: 
+
+![squid1](https://github.com/marcuscanuto/Servidores/blob/main/SQUID1.png)
+
+> É importante verificar o significado de cada parâmetro no Squid Docs, a documentação oficial do Squid. Além disso, é crucial prestar atenção na ordem das configurações, pois isso pode afetar o funcionamento do serviço.
+
+> Salve o arquivo.
+
+# 
+
+Agora, para criar o arquivo de sites proibidos, utilize o comando `touch /etc/squid/sitesproibidos`. Em seguida, adicione os sites que deseja bloquear editando o arquivo com o comando `nano /etc/squid/sitesproibidos`.
+
+![squid2](https://github.com/marcuscanuto/Servidores/blob/main/SQUID2.png)
+
+> Salve o arquivo.
+
+#
+
+Vamos alterar o valor do arquivo /proc/sys/net/ipv4/ip_forward de 0 para 1 usando o comando `echo 1 > /proc/sys/net/ipv4/ip_forward`.
+
+Em seguida, vamos executar o comando `iptables -t nat -A POSTROUTING -o enp0s3 -s 192.168.2.0/24 -j MASQUERADE` no terminal para mascarar os endereços da rede.
+
+Se o iptables ainda não estiver instalado, instale-o usando o comando `apt install iptables`.
+
+Por fim, reinicie o serviço com o comando `/etc/init.d/squid restart` e verifique o status do serviço com o comando `/etc/init.d/squid status`.
+
+
+![squid3](https://github.com/marcuscanuto/Servidores/blob/main/SQUID3.png)
+
+
+### Teste
+
+Configure o proxy no seu navegador edge colocando o endereço do seu servidor e a porta do serviço. O proxy pode ser encontrado em "configurações" no navegador. Salve
+
+![squid4](https://github.com/marcuscanuto/Servidores/blob/main/SQUID4.png)
+
+Testando no site bloqueado
+
+![squid5](https://github.com/marcuscanuto/Servidores/blob/main/SQUID5.jpeg)
