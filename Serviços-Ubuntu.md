@@ -720,7 +720,89 @@ Verificando arquivo no servidor
 ![smbd5](https://github.com/marcuscanuto/Servidores/blob/main/samba5.png) 
 
 
+# DHCP
+
+
+O DHCP (Dynamic Host Configuration Protocol) é um protocolo de rede usado para configurar dinamicamente as informações de rede necessárias para dispositivos se conectarem a uma rede. O DHCP é usado principalmente para atribuir endereços IP exclusivos a dispositivos em uma rede, juntamente com outras informações de rede, como máscara de sub-rede, gateway padrão e servidores DNS. O DHCP simplifica o processo de gerenciamento de rede, permitindo que os dispositivos sejam adicionados e removidos facilmente sem a necessidade de configuração manual das informações de rede.
+
+### Instalando DHCP
+
+Execute o comando `àpt install isc-dhcp-server`
+
+### Configuração 
+
+Antes de começarmos a usar o serviço DHCP, é necessário configurar o arquivo de configuração do servidor DHCP e definir qual interface de rede será usada. Para isso, precisamos descomentar a linha que indica o caminho do arquivo de configuração e definir a interface de rede a ser usada. Podemos encontrar a interface de rede correta usando o comando "ifconfig" e verificando qual interface tem o endereço IP da rede em que estamos conectados. No exemplo dado, a interface correta é "enp0s3".
+
+
+![dhcp1](https://github.com/marcuscanuto/Servidores/blob/main/dhcp1.png)
+
+![dhcp2](https://github.com/marcuscanuto/Servidores/blob/main/dhcp2.png)
+
+Agora, é preciso acessar a pasta do serviço por meio do comando "cd /etc/dhcp/" e abrir o arquivo dhcpd.conf. Esse arquivo é responsável por configurar o servidor DHCP e definir as configurações de rede que ele deve oferecer aos clientes.
+
+Para fazer as configurações, é necessário definir o "domain-name" com o nome do domínio que foi criado anteriormente, como o "canuto.com", e adicionar o endereço IP do servidor DNS na opção "domain-name-servers", que pode ser o endereço IP do próprio servidor ou de outro servidor DNS, como o 1.1.1.1 da CloudFLare.
+
+Já para o "default lease time", que é o tempo em que o cliente pode utilizar o endereço IP atribuído antes de precisar renovar com o servidor DHCP, é possível definir um valor de 600. Por outro lado, o "max lease time" é o tempo máximo que o endereço IP pode ser mantido pelo cliente antes de precisar ser renovado. Nesse caso, é possível definir um valor de 7200.
+
+
+![dhcp3](https://github.com/marcuscanuto/Servidores/blob/main/dhcp3.png)
+
+
+A seguir, será necessário adicionar ao arquivo de configuração do DHCP um exemplo de configuração que inclui informações como o intervalo de endereços IP que serão fornecidos aos clientes, o servidor de DNS que será utilizado, o nome do domínio, o roteador padrão, o endereço de broadcast, o tempo de duração padrão do contrato de locação do endereço IP e o tempo máximo que um cliente pode manter um endereço IP antes de renová-lo. Um exemplo de configuração é o seguinte:
+
+subnet 192.168.2.0 netmask 255.255.255.0 {  
+  range 192.168.2.107 192.168.2.180;
+  option domain-name-servers 192.168.2.107;
+  option domain-name "canuto.com";
+  option routers 192.168.2.1;
+  option broadcast-address 192.168.2.255;
+  default-lease-time 600;
+  max-lease-time 7200;
+}
+ 
+![dhcp4](https://github.com/marcuscanuto/Servidores/blob/main/dhcp4.png)
+
+#
+Vamos agora entender o que cada opção presente no exemplo de configuração do servidor DHCP faz.
+
+**Subnet 192.168.2.0 netmask 255.255.255.0:** Define o endereço IP e a máscara de sub-rede da rede. Nesse caso, o endereço IP é 192.168.2.107 e a máscara de sub-rede é 255.255.255.0, permitindo que a rede suporte até 256 hosts, excluindo o endereço de rede e o de broadcast.
+
+**Range 192.168.2.107 192.168.2.180:** Estabelece o intervalo de endereços IP que os clientes poderão utilizar. No exemplo, o intervalo compreende de 192.168.2.107 a 192.168.2.180.
+
+**Option domain-name-servers 192.168.2.107:** Indica o endereço do servidor DNS que será fornecido aos clientes.
+
+**Option domain-name "canuto.com":** Define o nome do domínio que será fornecido aos clientes.
+
+**Option routers 192.168.2.1:** Especifica o endereço do roteador padrão da rede. Nesse caso, o roteador padrão é o 192.168.2.1.
+
+**Option broadcast-address 192.168.2.255:** Define o endereço de broadcast da rede.
+
+**Default-lease-time 600:** Define o tempo de locação padrão para os endereços IP alocados aos clientes. No exemplo, o tempo padrão de locação é de 600 segundos (10 minutos).
+
+**Max-lease-time 7200:** Define o tempo máximo de locação para os endereços IP alocados aos clientes. Nesse caso, o tempo máximo é de 7200 segundos (2 horas), o que significa que após 2 horas, o cliente deverá renovar a locação do endereço IP.
+
+**ddns-update-style none:** Especifica como os registros DNS dinâmicos serão atualizados. A opção none significa que esses registros não serão atualizados automaticamente.
+
+Verifique se o DHCP está rodando e funcionando corretamente.
+
+![dhcp5](https://github.com/marcuscanuto/Servidores/blob/main/dhcp5.png)
 
 
 
+# Monitorix
 
+O Monitorix é uma ferramenta de monitoramento de sistema de código aberto que permite visualizar e acompanhar em tempo real o desempenho do sistema, como uso de CPU, memória, disco, rede, entre outras informações. Ele fornece gráficos e relatórios fáceis de ler e entender, tornando mais fácil para os administradores de sistemas identificarem possíveis problemas ou gargalos no sistema. Além disso, o Monitorix é fácil de instalar e configurar, e pode ser executado em uma variedade de plataformas Linux e BSD.
+
+
+# 
+
+### Instalando 
+
+Utilize o comando  `sudo apt install monitorix`
+
+### Acessando
+
+Depois de instalado, para acessar o serviço do Monitorix, é necessário digitar o endereço IP do seu servidor na porta 8080, seguido por "/monitorix" no navegador. Por exemplo, se o endereço IP do seu servidor for 192.168.2.107, o endereço para acessar o Monitorix seria 192.168.2.107:8080/monitorix. Quando você acessa o Monitorix pela primeira vez, ele estará vazio, sem dados para exibir até que ele comece a coletar informações. 
+
+
+![monitorix1](https://github.com/marcuscanuto/Servidores/blob/main/monitorix.png)
