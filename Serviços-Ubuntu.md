@@ -888,3 +888,49 @@ Configure o proxy no seu navegador edge colocando o endereço do seu servidor e 
 Testando no site bloqueado
 
 ![squid5](https://github.com/marcuscanuto/Servidores/blob/main/SQUID5.jpeg)
+
+
+
+# 
+
+
+
+# IPsec
+
+O IPSec (Internet Protocol Security) é um protocolo de segurança utilizado para garantir a proteção das informações transmitidas pela internet, especialmente em redes corporativas ou de acesso remoto. Ele atua criptografando os dados que são transmitidos entre dispositivos, o que ajuda a garantir a confidencialidade das informações, além de garantir a integridade e autenticidade dos dados, evitando que sejam adulterados ou interceptados por terceiros. O IPSec é amplamente utilizado em VPNs (Redes Virtuais Privadas) e em conexões ponto a ponto entre dispositivos, proporcionando um alto nível de segurança na transmissão de dados.
+
+###  Instalando IPsec
+
+Para instalar execute o comando `apt-get install strongswa`
+
+### Configurando 
+
+Primeiramente, é necessário acessar o arquivo de configuração do IPSec, que está localizado em **/etc/ipsec.conf**. Para fazer isso, é possível utilizar o editor de texto Nano ou qualquer outro editor de preferência. Após abrir o arquivo de configuração, será possível realizar as modificações e configurações necessárias para que o IPSec funcione corretamente de acordo com as necessidades do sistema.
+
+Para realizar as configurações necessárias do IPSec, é preciso descomentar os parâmetros específicos do arquivo de configuração, que estão comentados por padrão. Descomentar significa remover o caractere "#" no início da linha que define o parâmetro desejado, para que ele possa ser lido e interpretado pelo sistema corretamente. Dessa forma, é possível habilitar e configurar as opções necessárias para que o IPSec funcione adequadamente de acordo com as necessidades do usuário ou sistema.
+
+![ipsec](https://github.com/marcuscanuto/Servidores/blob/main/ipsec.png)
+
+
+adicione as configurações de vpn.
+conn vpnteste
+        authby=secret  
+        auto=start  
+        keyexchange=ikev2  
+        left=100.100.210.239  
+        right=100.100.210.238  
+        type=transport  
+        esp=aes256-sha2_256!  
+
+
+![ipsec2](https://github.com/marcuscanuto/Servidores/blob/main/ipsec2.png)
+
+
+Alguns dos parâmetros mais importantes na configuração do IPSec são "left", que recebe o endereço IP de origem, e "right", que recebe o endereço IP de destino. Além disso, é necessário editar o arquivo de autenticação "**/etc/ipsec.secrets**", que é onde a chave pré-compartilhada é definida para a autenticação. No exemplo dado, o comando "100.100.210.239 100.100.210.238 PSK 'teste'" foi utilizado para definir a autenticação com a senha "teste". É importante lembrar que a chave pré-compartilhada deve ser mantida em segredo, e deve ser forte o suficiente para garantir a segurança da conexão.
+
+
+![ipsec3](https://github.com/marcuscanuto/Servidores/blob/main/ipsec3.png)
+
+# 
+
+Para realizar o teste  utilize o comando `ping endereço ip` e verifique se tudo ocorre bem. 
