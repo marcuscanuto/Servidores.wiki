@@ -1,4 +1,4 @@
-![ws_1]()
+![ws_1](https://github.com/marcuscanuto/Servidores/blob/main/WS_1.png)
 
 # Introdução
 
@@ -24,38 +24,38 @@ Placa de rede: Gigabit
 
 ***
 
-.Iso Windows Server 2016
+# .Iso Windows Server 2016
 
 O processo de download do arquivo .iso é bastante fácil, bastando visitar  [o website oficial de downloads](https://www.microsoft.com/pt-br/evalcenter/download-windows-server-2016) e selecionar a opção de **64 bits** em Inglês. Utilizaremos nessa wiki a versão 
 
 > ⚠️ A versão que utilizaremos nessa wiki destina-se exclusivamente a testes, com uma duração gratuita de 180 dias. Caso você deseje implementá-la como um servidor de produção, é altamente recomendado adquirir uma licença oficial para garantir seu funcionamento contínuo e adequado.
 
-![ws_2]()
+![ws_2](https://github.com/marcuscanuto/Servidores/blob/main/WS_2.png)
 
 
 ***
 
-# Máquina virtual e instalação do sistema operacional.
+# Máquina virtual.
 
 Para criar a máquina virtual, entre no VirtualBox e selecione a opção "Novo".
 
-![VB_1]()
+![VB_1](https://github.com/marcuscanuto/Servidores/blob/main/VB_1.png)
 
 Em seguida, escolha um nome para identificar o seu servidor Windows e selecione também a imagem ISO correspondente ao sistema operacional. Clique em "Próximo".
 
-![VB_2]()
+![VB_2](https://github.com/marcuscanuto/Servidores/blob/main/VB_2.png)
 
 Agora vamos ajustar as configurações de hardware da nossa máquina virtual. Essa etapa é altamente dependente do seu hardware específico. É recomendado utilizar menos de 50% da capacidade do seu computador, tanto em termos de CPU 
 
-![VB_3]()
+![VB_3](https://github.com/marcuscanuto/Servidores/blob/main/VB_3.png)
 
 ⚠️ A recomendação é colocar no mínimo 30GB
 
-![VB_4]()
+![VB_4](https://github.com/marcuscanuto/Servidores/blob/main/VB_4.png)
 
 Em seguida, você será apresentado a um resumo das configurações realizadas. Nesse momento, é importante revisar todas as configurações feitas anteriormente e, caso esteja tudo correto, clique em "Finalizar".
 
-![VB_5]()
+![VB_5](https://github.com/marcuscanuto/Servidores/blob/main/VB_5.png)
 
 
 ***
