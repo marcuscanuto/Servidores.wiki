@@ -62,6 +62,32 @@ Em seguida, você será apresentado a um resumo das configurações realizadas. 
 
 # Sistema operacional 
 
+Para tornar o processo de instalação mais rápido e configurar a rede para uma conexão adequada, siga estes passos:
+
+1. Acesse as configurações da máquina virtual.  
+
+![S_1](https://github.com/marcuscanuto/Servidores/blob/main/VB_1.png)
+
+2. Na seção de configurações de rede, desative a conexão de rede ou desconecte a interface de rede.  
+
+![S_2]()
+
+3. Na mesma janela, selecione a opção "Rede".  
+
+![S_3]()
+
+4. Na seção "Conectado a", escolha "Placa em modo bridge" para obter um endereço IP da sua rede real, permitindo a conexão com o servidor posteriormente.  
+
+![S_4]()
+
+5. Na seção "Avançado", desmarque "Cabo conectado" para evitar atualizações durante a instalação, agilizando o processo.  
+
+![S_5]()
+
+6. Salve as configurações e feche a janela de configurações.  
+
+7. Agora, inicie a instalação do sistema operacional na máquina virtual.  
+8. Durante a instalação, evite realizar qualquer outra tarefa no seu computador, pois isso pode diminuir a velocidade do processo.  
 
 
 
