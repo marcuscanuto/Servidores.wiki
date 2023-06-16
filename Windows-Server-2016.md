@@ -35,9 +35,36 @@ O processo de download do arquivo .iso é bastante fácil, bastando visitar  [o 
 
 ***
 
-# Criando a máquina virtual 
+# Máquina virtual e instalação do sistema operacional.
 
-Para criar a máquina virtual você pode seguir o
+Para criar a máquina virtual, entre no VirtualBox e selecione a opção "Novo".
+
+![VB_1]()
+
+Em seguida, escolha um nome para identificar o seu servidor Windows e selecione também a imagem ISO correspondente ao sistema operacional. Clique em "Próximo".
+
+![VB_2]()
+
+Agora vamos ajustar as configurações de hardware da nossa máquina virtual. Essa etapa é altamente dependente do seu hardware específico. É recomendado utilizar menos de 50% da capacidade do seu computador, tanto em termos de CPU 
+
+![VB_3]()
+
+⚠️ A recomendação é colocar no mínimo 30GB
+
+![VB_4]()
+
+Em seguida, você será apresentado a um resumo das configurações realizadas. Nesse momento, é importante revisar todas as configurações feitas anteriormente e, caso esteja tudo correto, clique em "Finalizar".
+
+![VB_5]()
+
+
+***
+
+# Sistema operacional 
+
+
+
+
 
 
 
