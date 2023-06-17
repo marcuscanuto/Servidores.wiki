@@ -125,31 +125,31 @@ Para acessar o servidor, pressione as teclas Ctrl + Alt + Del. Caso não seja po
 
 Após a conclusão da instalação do servidor e o Login efetuado, você será redirecionado para esse página. 
 
-![LI_1]()
+![LI_1](https://github.com/marcuscanuto/Servidores/blob/main/LI1.png)
 
 Pressione as teclas `Ctrl + Esc` e pesquise por **Server Manager** ao abrir o aplicativo você verá a seguinte tela.
 
-![LI_2]()
+![LI_2](https://github.com/marcuscanuto/Servidores/blob/main/LI2.png)
 
 No canto superior esquerdo você encontrará o **Local Server **, aqui podemos encontrar informações do servidor.
 
-![LI_3]()
+![LI_3](https://github.com/marcuscanuto/Servidores/blob/main/LI3.png)
 
 Na opção **All Servers** podemos encontrar todos os servidores encontrados.
 
-![LI_4]()
+![LI_4](https://github.com/marcuscanuto/Servidores/blob/main/LI4.png)
 
 Em **File and Storage Services** você encontrará o serviço de compartilhamento de arquivo que já se encontra instalado no servidor, é recomendável **não utilizar ele com a configuração inicial**. 
 
-![LI_5]()
+![LI_5](https://github.com/marcuscanuto/Servidores/blob/main/LI5.png)
 
 No canto superior direito, podemos encontrar o Manage (Gerenciar), que é a ferramenta central para adicionar ou remover funções e recursos, adicionar servidores, criar grupos de servidores e gerenciar as propriedades do servidor. Essa interface é extremamente poderosa para administrar e configurar o sistema de forma eficiente.
 
-![LI_6]()
+![LI_6](https://github.com/marcuscanuto/Servidores/blob/main/LI6.png)
 
 Além disso, também encontraremos a seção Tools (Ferramentas). Nessa seção, estão localizadas as configurações de todas as funções e recursos adicionados no servidor. Aqui, você terá acesso às ferramentas necessárias para ajustar e personalizar as configurações de maneira adequada, garantindo um gerenciamento eficiente do sistema.
 
-![LI_7]()
+![LI_7](https://github.com/marcuscanuto/Servidores/blob/main/LI7.png)
 
 
 ***
