@@ -143,11 +143,11 @@ Em **File and Storage Services** você encontrará o serviço de compartilhament
 
 ![LI_5](https://github.com/marcuscanuto/Servidores/blob/main/LI5.png)
 
-No canto superior direito, podemos encontrar o Manage (Gerenciar), que é a ferramenta central para adicionar ou remover funções e recursos, adicionar servidores, criar grupos de servidores e gerenciar as propriedades do servidor. Essa interface é extremamente poderosa para administrar e configurar o sistema de forma eficiente.
+No canto superior direito, podemos encontrar o **Manage** (Gerenciar), que é a ferramenta central para adicionar ou remover funções e recursos, adicionar servidores, criar grupos de servidores e gerenciar as propriedades do servidor. Essa interface é extremamente poderosa para administrar e configurar o sistema de forma eficiente.
 
 ![LI_6](https://github.com/marcuscanuto/Servidores/blob/main/LI6.png)
 
-Além disso, também encontraremos a seção Tools (Ferramentas). Nessa seção, estão localizadas as configurações de todas as funções e recursos adicionados no servidor. Aqui, você terá acesso às ferramentas necessárias para ajustar e personalizar as configurações de maneira adequada, garantindo um gerenciamento eficiente do sistema.
+Além disso, também encontraremos a seção **Tools** (Ferramentas). Nessa seção, estão localizadas as configurações de todas as funções e recursos adicionados no servidor. Aqui, você terá acesso às ferramentas necessárias para ajustar e personalizar as configurações de maneira adequada, garantindo um gerenciamento eficiente do sistema.
 
 ![LI_7](https://github.com/marcuscanuto/Servidores/blob/main/LI7.png)
 
