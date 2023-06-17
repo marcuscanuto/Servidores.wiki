@@ -80,43 +80,43 @@ Para tornar o processo de instalação mais rápido e configurar a rede para uma
 
 6. Agora, inicie a máquina virtual para inicializar a instalação do sistema operacional. Durante a instalação, evite realizar qualquer outra tarefa no seu computador, pois isso pode diminuir a velocidade do processo.   
 
-![S_3]()
+![S_3](https://github.com/marcuscanuto/Servidores/blob/main/S_3.png)
 
 Avance com a opção "Next"
 
-![S_4]()
+![S_4](https://github.com/marcuscanuto/Servidores/blob/main/S_4.png)
 
 Selecione " Install now"
 
-![S_5]()
+![S_5](https://github.com/marcuscanuto/Servidores/blob/main/S_5.png)
 
 A seguir, vamos escolher a versão do Windows que será a 2016 Standard Evaluation (Desktop Experience). Clique em "Next" para prosseguir.
 
-![S_6]() 
+![S_6](https://github.com/marcuscanuto/Servidores/blob/main/S_6.png) 
 
 Aceite os termos flegando a opção " I accept the license terms" e na sequência prossiga clicando em "Next"
 
-![S_7]() 
+![S_7](https://github.com/marcuscanuto/Servidores/blob/main/S_7.png) 
 
 Iremos selecionar a segunda opção para customizar a instalação.
 
-![S_8]() 
+![S_8](https://github.com/marcuscanuto/Servidores/blob/main/S_8.png) 
 
 Selecione o disco e clique em "Next"
 
-![S_9]() 
+![S_9](https://github.com/marcuscanuto/Servidores/blob/main/S_9.png) 
 
 Aguarde a instalação ser concluída. 
 
-![S_10]() 
+![S_10](https://github.com/marcuscanuto/Servidores/blob/main/S_10.png) 
 
 Após reiniciar, a máquina solicitará as informações para o servidor, incluindo a senha. É altamente recomendável que você escolha uma senha forte, contendo letras maiúsculas, minúsculas e números.
 
-![S_11]()
+![S_11](https://github.com/marcuscanuto/Servidores/blob/main/S_11.png)
 
 Para acessar o servidor, pressione as teclas Ctrl + Alt + Del. Caso não seja possível, você pode entrar clicando na parte superior esquerda do VirtualBox, selecionando "Entrar", depois "Teclado" e, em seguida, "Inserir Ctrl + Alt + Del".  Agora é só colocar suas credenciais. 
 
-![S_12]()
+![S_12](https://github.com/marcuscanuto/Servidores/blob/main/S_12.png)
 
 
 ***
