@@ -187,11 +187,11 @@ Para alterar o nome do servidor faça os seguintes passos:
 * Entre em Local Server 
 * Clique no nome do servidor em **Computer name**
 
-![CFW_1]()
+![CFW_1](https://github.com/marcuscanuto/Servidores/blob/main/CFW1.png)
 
 * Clique em **Change**
 
-![CFW_1]()
+![CFW_2](https://github.com/marcuscanuto/Servidores/blob/main/CFW2.png)
 
 * Adicione o nome do seu servidor. É importante que você escolha um nome de fácil identificação do servidor em questão.
 * Confirme com o click em **"OK"** e reinicie clicando em **"Restart Now"** novamente.
