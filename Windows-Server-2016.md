@@ -194,4 +194,4 @@ Para alterar o nome do servidor faça os seguintes passos:
 ![CFW_1]()
 
 * Adicione o nome do seu servidor. É importante que você escolha um nome de fácil identificação do servidor em questão.
-* Confirme com o click em **"OK"** e reinicie clicando em "Restart Now" novamente.
+* Confirme com o click em **"OK"** e reinicie clicando em **"Restart Now"** novamente.
