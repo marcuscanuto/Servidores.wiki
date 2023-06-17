@@ -64,37 +64,64 @@ Em seguida, você será apresentado a um resumo das configurações realizadas. 
 
 Para tornar o processo de instalação mais rápido e configurar a rede para uma conexão adequada, siga estes passos:
 
-1. Acesse as configurações da máquina virtual.  
+1. Acesse a máquina virtual e selecione "Configurações".  
 
-![S_1](https://github.com/marcuscanuto/Servidores/blob/main/VB_1.png)
+![S_1](https://github.com/marcuscanuto/Servidores/blob/main/S_1.png)
 
-2. Na seção de configurações de rede, desative a conexão de rede ou desconecte a interface de rede.  
+2. Na janela que irá abrir, selecione a opção "Rede".  
 
-![S_2]()
+3. Na seção "Conectado a", escolha "Placa em modo bridge" para obter um endereço IP da sua rede real, permitindo a conexão com o servidor posteriormente.  
 
-3. Na mesma janela, selecione a opção "Rede".  
+4. Na seção "Avançado", desmarque "Cabo conectado" para evitar atualizações durante a instalação, agilizando o processo.  
+
+![S_2](https://github.com/marcuscanuto/Servidores/blob/main/S_2.png)
+
+5. Salve as configurações com o click em "OK" e feche a janela de configurações.  
+
+6. Agora, inicie a máquina virtual para inicializar a instalação do sistema operacional. Durante a instalação, evite realizar qualquer outra tarefa no seu computador, pois isso pode diminuir a velocidade do processo.   
 
 ![S_3]()
 
-4. Na seção "Conectado a", escolha "Placa em modo bridge" para obter um endereço IP da sua rede real, permitindo a conexão com o servidor posteriormente.  
+Avance com a opção "Next"
 
 ![S_4]()
 
-5. Na seção "Avançado", desmarque "Cabo conectado" para evitar atualizações durante a instalação, agilizando o processo.  
+Selecione " Install now"
 
 ![S_5]()
 
-6. Salve as configurações e feche a janela de configurações.  
+A seguir, vamos escolher a versão do Windows que será a 2016 Standard Evaluation (Desktop Experience). Clique em "Next" para prosseguir.
 
-7. Agora, inicie a instalação do sistema operacional na máquina virtual.  
-8. Durante a instalação, evite realizar qualquer outra tarefa no seu computador, pois isso pode diminuir a velocidade do processo.  
+![S_6]() 
+
+Aceite os termos flegando a opção " I accept the license terms" e na sequência prossiga clicando em "Next"
+
+![S_7]() 
+
+Iremos selecionar a segunda opção para customizar a instalação.
+
+![S_8]() 
+
+Selecione o disco e clique em "Next"
+
+![S_9]() 
+
+Aguarde a instalação ser concluída. 
+
+![S_10]() 
+
+Após reiniciar, a máquina solicitará as informações para o servidor, incluindo a senha. É altamente recomendável que você escolha uma senha forte, contendo letras maiúsculas, minúsculas e números.
+
+![S_11]()
+
+Para acessar o servidor, pressione as teclas Ctrl + Alt + Del. Caso não seja possível, você pode entrar clicando na parte superior esquerda do VirtualBox, selecionando "Entrar", depois "Teclado" e, em seguida, "Inserir Ctrl + Alt + Del".  Agora é só colocar suas credenciais. 
+
+![S_12]()
 
 
+***
 
-
-
-
-
+# Layout Inicial 
 
 
  
