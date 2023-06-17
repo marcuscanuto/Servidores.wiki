@@ -156,3 +156,26 @@ Além disso, também encontraremos a seção **Tools** (Ferramentas). Nessa seç
 
 
 # Atualizar Windows Server
+
+É de extrema importância atualizar o servidor. Manter o Windows atualizado é essencial para evitar vulnerabilidades que possam ser exploradas por invasores. Para realizar a atualização, basta acessar o "Windows Update". Algumas atualizações podem demorar bastante, portanto, é recomendável reservar um tempo dedicado exclusivamente para esse processo. Considere reservar pelo menos um dia para realizar todas as atualizações necessárias. 
+
+> ⚠️ Se você estiver utilizando uma máquina virtual e não houver espaço suficiente alocado, é importante ter cuidado ao realizar atualizações, pois isso pode resultar em corrupção da máquina. Certifique-se de que há espaço de armazenamento adequado disponível antes de prosseguir com as atualizações. É recomendável fazer um backup completo da máquina virtual antes de iniciar o processo de atualização, para garantir a segurança dos seus dados.
+
+* Pressione as teclas `Ctrl + Esc`e pesquise por **Windows Update**. 
+
+![AT_1](https://github.com/marcuscanuto/Servidores/blob/main/AT1.png)
+
+* Ao abrir a janela do Windows Update, você pode seguir em **Check For updates** verificar se há atualizações disponíveis. 
+
+![AT_2](https://github.com/marcuscanuto/Servidores/blob/main/AT2.png)
+
+Faça as atualizações.
+
+![AT_3](https://github.com/marcuscanuto/Servidores/blob/main/AT3.png)
+
+**Depois de atualizar o servidor precisa ser reiniciado.**
+
+
+***
+
+# Configurações iniciais para Windows Server 2016
