@@ -195,3 +195,21 @@ Para alterar o nome do servidor faça os seguintes passos:
 
 * Adicione o nome do seu servidor. É importante que você escolha um nome de fácil identificação do servidor em questão.
 * Confirme com o click em **"OK"** e reinicie clicando em **"Restart Now"** novamente.
+
+## Configurando hora do servidor
+
+Agora vamos acertar a hora do servidor, apesar de não parecer importânte acertar a hora do servidor ela é de muita importância, pois todos os logs do sistema ficam registrado as horas isso afeta diretamente os registros de eventos e auditoria, e caso essas horas estejam erradas o servidor pode aprensentar erros de sincronização de eventos, além seus logs estaram todos com as horas erradas dificultando a resolução do problema, para que tais problemas não ocorra vamos arrumar a hora indo em Time Zone.
+
+
+* Em local server  Acesse o **Time Zone**
+
+![hora1](https://github.com/marcuscanuto/Servidores/blob/main/Hora1.png)
+
+* Clique em **Change Time Zone**
+
+![hora2](https://github.com/marcuscanuto/Servidores/blob/main/Hora2.png)
+
+* Por favor, selecione o fuso horário correspondente a região do seu servidor e clique em OK para confirmar.
+
+![hora3](https://github.com/marcuscanuto/Servidores/blob/main/Hora3.png)
+
