@@ -123,5 +123,30 @@ Para acessar o servidor, pressione as teclas Ctrl + Alt + Del. Caso não seja po
 
 # Layout Inicial 
 
+Após a conclusão da instalação do servidor e o Login efetuado, você será redirecionado para esse página. 
 
- 
+![LI_1]()
+
+Pressione as teclas `Ctrl + Esc` e pesquise por **Server Manager** ao abrir o aplicativo você verá a seguinte tela.
+
+![LI_2]()
+
+No canto superior esquerdo você encontrará o **Local Server **, aqui podemos encontrar informações do servidor.
+
+![LI_3]()
+
+Na opção **All Servers** podemos encontrar todos os servidores encontrados.
+
+![LI_4]()
+
+Em **File and Storage Services** você encontrará o serviço de compartilhamento de arquivo que já se encontra instalado no servidor, é recomendável **não utilizar ele com a configuração inicial**. 
+
+![LI_5]()
+
+No canto superior direito, podemos encontrar o Manage (Gerenciar), que é a ferramenta central para adicionar ou remover funções e recursos, adicionar servidores, criar grupos de servidores e gerenciar as propriedades do servidor. Essa interface é extremamente poderosa para administrar e configurar o sistema de forma eficiente.
+
+![LI_6]()
+
+Além disso, também encontraremos a seção Tools (Ferramentas). Nessa seção, estão localizadas as configurações de todas as funções e recursos adicionados no servidor. Aqui, você terá acesso às ferramentas necessárias para ajustar e personalizar as configurações de maneira adequada, garantindo um gerenciamento eficiente do sistema.
+
+![LI_7]()
