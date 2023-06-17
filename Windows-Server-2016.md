@@ -176,6 +176,22 @@ Faça as atualizações.
 **Depois de atualizar o servidor precisa ser reiniciado.**
 
 
-***
+***"OK"
 
 # Configurações iniciais para Windows Server 2016
+
+## Alterando nome do servidor
+
+Para alterar o nome do servidor faça os seguintes passos:
+
+* Entre em Local Server 
+* Clique no nome do servidor em **Computer name**
+
+![CFW_1]()
+
+* Clique em **Change**
+
+![CFW_1]()
+
+* Adicione o nome do seu servidor. É importante que você escolha um nome de fácil identificação do servidor em questão.
+* Confirme com o click em **"OK"** e reinicie clicando em "Restart Now" novamente.
