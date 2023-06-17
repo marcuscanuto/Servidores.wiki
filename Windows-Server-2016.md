@@ -150,3 +150,9 @@ No canto superior direito, podemos encontrar o Manage (Gerenciar), que é a ferr
 Além disso, também encontraremos a seção Tools (Ferramentas). Nessa seção, estão localizadas as configurações de todas as funções e recursos adicionados no servidor. Aqui, você terá acesso às ferramentas necessárias para ajustar e personalizar as configurações de maneira adequada, garantindo um gerenciamento eficiente do sistema.
 
 ![LI_7]()
+
+
+***
+
+
+# Atualizar Windows Server
