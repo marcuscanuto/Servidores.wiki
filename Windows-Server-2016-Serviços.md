@@ -48,6 +48,57 @@ Para acessar as configurações basta seguir os seguintes passo:
 
 * Acesse Tools e procure por **Internet Information Services (IIS) Manager**
 
-* Clique no nome do seu servidor para ver as configurações.
+* **Clique no nome do seu servidor** para ver as configurações.
 
-* No lado direito da tela, você encontrará as opções de Restart, Start e Stop, que permitem reiniciar, iniciar e parar o serviço, respectivamente.
+* No lado direito da tela, você encontrará as opções de **Restart, Start e Stop**, que permitem reiniciar, iniciar e parar o serviço, respectivamente.
+
+* Ao clicar no botão direito do mouse em cima do nome do servidor você encontrará as opções de **Add site e Add FTP**
+
+* Na categoria "Sites", você encontrará a opção "Default Web Site". Ao clicar nessa opção, você poderá acessar as configurações relacionadas ao site padrão. Em seguida, clique duas vezes em "Default Document" para visualizar os documentos padrões do site.
+
+* Para encontrar a pasta onde ficam os arquivos padrão do site no Windows Server, você pode seguir o caminho `C:/inetpub/wwwroot`.
+
+* Na categoria "Sites", ao selecionar o **"Default Web Site"** e em seguida dar um duplo clique em **"Authentication"**, você terá acesso às configurações de autenticação. Nessa seção, é possível habilitar ou desabilitar os métodos de autenticação disponíveis, como autenticação básica, autenticação integrada do Windows, autenticação de formulário, entre outros.
+
+![IIS4](https://github.com/marcuscanuto/Servidores/blob/main/IIS4.gif)
+
+Para adicionar um site siga os passos:
+
+* Clique com o botão direito do mouse no nome do seu servidor e escolha a opção Add site.
+
+* Escolha o nome do seu site
+
+* Crie uma nova pasta nesse caminho `C:/inetpub/wwwroot`, iremos utilizar o http e a porta 8080.
+
+* Finalize clicando em **"OK"**.
+
+![IIS5](https://github.com/marcuscanuto/Servidores/blob/main/IIS5.gif)
+
+* Para criar o arquivo index.html e ser exibido o site sigo os passos:
+
+* Entre na pasta `C:/inetpub/wwwroot` copie o arquivo **iistart** e cole dentro da pasta do seu novo site.
+
+* Renomeie o arquivo para **index** e abra o arquivo com o bloco de notas.
+
+* Personalize o HTML como quiser.
+
+* Para realizar modificações nas páginas de erro, você pode acessar a categoria "Sites" e clicar em **"Error pages"**. Nessa seção, você terá a opção de visualizar a localização dos arquivos ou substituí-los por arquivos personalizados de sua escolha.
+
+![IIS6](https://github.com/marcuscanuto/Servidores/blob/main/IIS6.gif)
+
+
+Para criar um certificado SSL auto assinado basta seguir os seguintes passos:
+
+* Clique no nome do servidor para aparecer as opções e logo em seguida clique em **"Server Certificates"**.
+
+* Clique agora em "Create self-Signed certificate" 
+
+* Escolha o nome para o seu certificado.
+
+* Em **"Select a certificate store for the new certificate"** selecione a opção **"Web hosting"**. Pressione "OK"****
+
+![IIS7]()
+
+
+
+
