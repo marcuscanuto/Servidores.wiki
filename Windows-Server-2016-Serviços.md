@@ -1,4 +1,3 @@
-![IIS1](https://github.com/marcuscanuto/Servidores/blob/main/IIS1.png)
 
 # IIS e FTP -  Internet Information Services & File Transfer Protocol.
 
@@ -121,6 +120,36 @@ Para criar um certificado SSL auto assinado basta seguir os seguintes passos:
 
 ![IIS8](https://github.com/marcuscanuto/Servidores/blob/main/IIS8.gif)
 
+Para adicionar o certificado ao site criado siga os passos:
+
+* Clique no site com o botão direito e escolha a opção "Edit Bindings...".
+
+* Clique em **"Add"** 
+
+* Em "type" selecione **"https"** 
+
+* Em "SSL certificate:" **Selecione o seu certificado gerado** e na sequência clique me "OK" e "close"
+
+* Como o certificado não foi autenticado por nenhuma certificadora o navegador considera perigoso.
+
+![IIS9.1](https://github.com/marcuscanuto/Servidores/blob/main/IIS9.1.png)
+
+![IIS9](https://github.com/marcuscanuto/Servidores/blob/main/IIS9.gif)
+
+Dentro da seção "Address and Domain Restrictions", é possível gerenciar as restrições de acesso com base em endereços IP ou domínios. Siga as etapas:
+
+* Para adicionar uma restrição de IP vá até as opções de configurações do site e selecione **"IP Address and Doma..."**
+
+* "Add Allow Entry" permite o IP.
+
+* "Add deny Entry" nega acesso ao IP .
+
+![IIS10](https://github.com/marcuscanuto/Servidores/blob/main/IIS10.gif)
 
 
+***
+
+# Samba 
+
+O Samba é um software de código aberto que implementa o protocolo de compartilhamento de arquivos do Windows, permitindo que um servidor com sistema operacional Windows Server atue como um servidor de arquivos e impressão compatível com clientes Windows.
 
