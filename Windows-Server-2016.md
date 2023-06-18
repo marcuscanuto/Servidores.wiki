@@ -244,5 +244,5 @@ Para configurar o endereço IP basta seguir os seguintes passos:
 Após finalizar as configurações iniciais podemos instalar os recursos.
 
 ***
-
+![](https://github.com/marcuscanuto/Servidores/blob/main/legal-okay.gif)
 
