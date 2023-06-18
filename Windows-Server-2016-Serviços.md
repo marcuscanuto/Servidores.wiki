@@ -157,12 +157,12 @@ O Samba é um software de código aberto que implementa o protocolo de compartil
 
 Para seguir com a instalação siga o passo a passo:
 
-![WSM_1]()
+![WSM_1](https://github.com/marcuscanuto/Servidores/blob/main/WSM_1.gif)
 
 * EM **"File Server Resouce Manager"** é onde faremos as configurações.
 
 
-![WSM_2]()
+![WSM_2](https://github.com/marcuscanuto/Servidores/blob/main/WSM_2.gif)
 
 * Dentro da seção **"Quotas Management"** e, mais especificamente, na opção "Quotas", você pode definir limites para o uso de recursos de uma determinada pasta. Isso inclui a capacidade de estabelecer um limite máximo de espaço em disco que a pasta pode ocupar, limitando a quantidade de megabytes (MB) que podem ser armazenados na pasta.
 
@@ -176,7 +176,7 @@ Para seguir com a instalação siga o passo a passo:
 
 * Dentro da seção **"Reports Storage Management"**, você pode configurar os relatórios que o servidor irá gerar sobre todas as atividades ocorrendo no sistema. Esses relatórios são de extrema importância para fins de auditoria, pois fornecem um registro detalhado dos eventos e ações que acontecem no servidor. Permite escolher o local de armazenamento, 
 
-![WSM_3]()
+![WSM_3](https://github.com/marcuscanuto/Servidores/blob/main/WSM_3.gif)
 
 > Vamos criar uma pasta compartilhada. 
 
@@ -220,6 +220,6 @@ Para seguir com a instalação siga o passo a passo:
 
 * Em "Shares" podemos ver nossa pasta compartilhada.
 
-![WSM_]()
+![WSM_4]()
 
 
