@@ -16,6 +16,9 @@ Para instalar faça os seguintes passos:
 * Flag a opção **Web Server (IIS)** e clique em **"Next"**
 * Pressione **"Next" ** novamente pois não iremos selecionar nenhuma Features.
 * Ao abrir o resume pode seguir com o **"Next"**.
+
+![IIS2]()
+
 * Em Roles Services é onde iremos selecionar quais recursos serão instalados.    
 
 
