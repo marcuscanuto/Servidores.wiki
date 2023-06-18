@@ -220,6 +220,6 @@ Para seguir com a instalação siga o passo a passo:
 
 * Em "Shares" podemos ver nossa pasta compartilhada.
 
-![WSM_4]()
+![WSM_4](https://github.com/marcuscanuto/Servidores/blob/main/WSM_4.gif)
 
 
