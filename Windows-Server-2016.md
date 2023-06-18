@@ -220,15 +220,29 @@ Para configurar o endereço IP basta seguir os seguintes passos:
 
 * Acesse Local Server e clique em Ethernet
 
-![IP1]()
+![IP1](https://github.com/marcuscanuto/Servidores/blob/main/IP1.png)
 
 * Clique com o botão direito do mouse encima da sua placa de rede e depois escolha a opção em Properties.
 
-![IP2]()
+![IP2](https://github.com/marcuscanuto/Servidores/blob/main/IP2.png)
 
 * Procure a opção de IPV4 e dê dois cliques para abrir a tela de configuração de IP.
 
-![IP3]()
+![IP3](https://github.com/marcuscanuto/Servidores/blob/main/IP3.png)
 
 * Com a tela de configuração aberta Selecione a opção **"Use the following IP Address"** para colocar o endereço IP do servidor manualmente.
 * Se você tiver dúvidas sobre endereçamento IP, você pode acessar o  [LINK](https://www.kaspersky.com.br/resource-center/definitions/what-is-an-ip-address) a seguir para obter mais informações e esclarecimentos adicionais.
+
+* Clique em "**OK"** para confirmar. 
+
+![IP4](https://github.com/marcuscanuto/Servidores/blob/main/IP4.png)
+
+* Selecione "Yes" quando aparecer essa janela.
+
+![IP5](https://github.com/marcuscanuto/Servidores/blob/main/IP5.png)
+
+Após finalizar as configurações iniciais podemos instalar os recursos.
+
+***
+
+
