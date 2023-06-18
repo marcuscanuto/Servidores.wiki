@@ -158,3 +158,68 @@ O Samba é um software de código aberto que implementa o protocolo de compartil
 Para seguir com a instalação siga o passo a passo:
 
 ![WSM_1]()
+
+* EM **"File Server Resouce Manager"** é onde faremos as configurações.
+
+
+![WSM_2]()
+
+* Dentro da seção **"Quotas Management"** e, mais especificamente, na opção "Quotas", você pode definir limites para o uso de recursos de uma determinada pasta. Isso inclui a capacidade de estabelecer um limite máximo de espaço em disco que a pasta pode ocupar, limitando a quantidade de megabytes (MB) que podem ser armazenados na pasta.
+
+* Dentro da seção **"Quota Templates"**, você tem a opção de utilizar configurações pré-definidas que podem ser aplicadas facilmente em suas pastas compartilhadas.
+
+* Dentro da seção **"File Screens Management"** e, mais especificamente, na opção "File Screens", você pode configurar regras para controlar os tipos de arquivos que são permitidos ou bloqueados em uma determinada pasta compartilhada.
+
+* Dentro da seção **"File Screens Templates"**, você tem a opção de utilizar configurações pré-definidas que podem ser facilmente aplicadas em suas pastas compartilhadas. Esses templates são conjuntos de configurações pré-configuradas que agilizam o processo de implementação de restrições de arquivos.
+
+* Na seção **"File Management Tasks"**, você pode visualizar todas as atividades em andamento no momento. No entanto, se não houver nenhuma atividade em curso no seu servidor no momento, a lista estará vazia.  
+
+* Dentro da seção **"Reports Storage Management"**, você pode configurar os relatórios que o servidor irá gerar sobre todas as atividades ocorrendo no sistema. Esses relatórios são de extrema importância para fins de auditoria, pois fornecem um registro detalhado dos eventos e ações que acontecem no servidor. Permite escolher o local de armazenamento, 
+
+![WSM_3]()
+
+> Vamos criar uma pasta compartilhada. 
+
+* Acesse **"File and Storage Services"** e, em seguida, vá para a seção **"Shares"**.
+
+* No espaço em branco clique com o botão direito do mouse e selecione **"New shere"**.
+
+* Na sequência selecione **"SMB Shere - Advanced"**.
+
+* Selecionar **"Type a custom path"** para selecionarmos uma pasta personalizada e logo após clique em **"Browser"**.
+
+* Vamos criar uma pasta para ser compartilhada e na sequência selecione **"Select Folder"**.
+
+* Selecione "NEXT".
+
+* Coloque uma descrição para a pasta caso necessário e prossiga .
+
+* Na próxima etapa iremos flegar os 3 itens. Em seguida você verá as informações para cada item.
+
+> **"Enable Access-based Enumeration"** é uma opção que controla a visibilidade de arquivos e pastas compartilhados com base nas permissões dos usuários. Ao habilitá-la, somente os itens acessíveis pelos usuários serão visíveis, garantindo maior segurança e evitando informações desnecessárias.
+
+> **"Allow caching of share"** permite o armazenamento em cache dos arquivos compartilhados nos clientes, visando melhorar o desempenho e a velocidade de acesso.
+
+> **"Encrypt Data Access"** criptografa dados em um compartilhamento de pasta, protegendo a confidencialidade durante a transmissão pela rede.
+
+* Na próxima clique em **"Customize Permissions".**
+
+* Ao abrir a janela clique em **"Disable Inheritance"** e na sequência em **"Remove all inherited permissions from this object"** para apagar as permissões predefinidas.
+
+* Agora clique em **"Add"**, na sequência clique **"Select a principal"**  e em seguida em **"Advanced"**.
+
+* Clique em **"Find Now", selecione o usuário e clique em "OK".**
+
+* Agora selecione as permissões do usuário e clique em "OK".
+
+* Prossiga com "Next".
+
+* Na sequência, você pode escolher as quotas desejadas ou selecionar um template e avançar.
+
+* Mostrará o resumo e podemos selecionar **"Create"**.
+
+* Em "Shares" podemos ver nossa pasta compartilhada.
+
+![WSM_]()
+
+
