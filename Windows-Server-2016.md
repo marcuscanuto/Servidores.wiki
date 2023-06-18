@@ -213,3 +213,22 @@ Agora vamos acertar a hora do servidor, apesar de não parecer importânte acert
 
 ![hora3](https://github.com/marcuscanuto/Servidores/blob/main/Hora3.png)
 
+
+## Configurar IP do Windows Server
+
+Para configurar o endereço IP basta seguir os seguintes passos:
+
+* Acesse Local Server e clique em Ethernet
+
+![IP1]()
+
+* Clique com o botão direito do mouse encima da sua placa de rede e depois escolha a opção em Properties.
+
+![IP2]()
+
+* Procure a opção de IPV4 e dê dois cliques para abrir a tela de configuração de IP.
+
+![IP3]()
+
+* Com a tela de configuração aberta Selecione a opção **"Use the following IP Address"** para colocar o endereço IP do servidor manualmente.
+* Se você tiver dúvidas sobre endereçamento IP, você pode acessar o  [LINK](https://www.kaspersky.com.br/resource-center/definitions/what-is-an-ip-address) a seguir para obter mais informações e esclarecimentos adicionais.
