@@ -87,6 +87,28 @@ Para adicionar um site siga os passos:
 ![IIS6](https://github.com/marcuscanuto/Servidores/blob/main/IIS6.gif)
 
 
+Para liberar a porta 8080 no Firewall siga os passos:
+
+* Pesquise na barra de pesquisa por "Firewall" e selecione o **"Windows firewall with Advanced Security"**.
+
+* Na parte superior esquerda você encontrará o "Inbound Rules" ao entrar selecione a opção **"New rule"**.
+
+* Selecione a opção **"Port"** e pressione "Next".
+
+* Selecione a **porta 8080** e pressione "Next".
+
+* Selecione a opção **Allow the connection** e pressione "Next".
+
+* Deixe todos os campos marcados e pressione "Next".
+
+* Coloque **o nome do site**(SiteTeste) e pressione "Finish".
+
+* Para realizar o teste abra no navegador com o endereço IP/8080 ou endereço IP/sua porta.
+
+![IIS7.1](https://github.com/marcuscanuto/Servidores/blob/main/IIS7.1.png)
+
+![IIS7](https://github.com/marcuscanuto/Servidores/blob/main/IIS7.gif)
+ 
 Para criar um certificado SSL auto assinado basta seguir os seguintes passos:
 
 * Clique no nome do servidor para aparecer as opções e logo em seguida clique em **"Server Certificates"**.
@@ -97,7 +119,7 @@ Para criar um certificado SSL auto assinado basta seguir os seguintes passos:
 
 * Em **"Select a certificate store for the new certificate"** selecione a opção **"Web hosting"**. Pressione "OK"****
 
-![IIS7]()
+![IIS8](https://github.com/marcuscanuto/Servidores/blob/main/IIS8.gif)
 
 
 
