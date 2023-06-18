@@ -153,3 +153,8 @@ Dentro da seção "Address and Domain Restrictions", é possível gerenciar as r
 
 O Samba é um software de código aberto que implementa o protocolo de compartilhamento de arquivos do Windows, permitindo que um servidor com sistema operacional Windows Server atue como um servidor de arquivos e impressão compatível com clientes Windows.
 
+## Instalação Samba
+
+Para seguir com a instalação siga o passo a passo:
+
+![WSM_1]()
