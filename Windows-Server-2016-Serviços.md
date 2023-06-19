@@ -300,7 +300,7 @@ Siga os passos:
 
 > Pasta **"Printers":** Lista todas as impressoras disponíveis no servidor.
 
-> Clique com o botão direito do mouse no servidor de impressão desejado. No menu de contexto, selecione a opção **"Properties"**.
+* Clique com o botão direito do mouse no servidor de impressão desejado. No menu de contexto, selecione a opção **"Properties"**.
 
 * Clique no botão **"Add Port"** (Adicionar Porta). Isso abrirá uma nova janela onde você pode selecionar o tipo de porta a ser adicionada.
 
