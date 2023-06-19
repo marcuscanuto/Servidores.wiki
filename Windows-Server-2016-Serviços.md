@@ -257,7 +257,7 @@ Siga os passos a seguir:
 
 * Pressione **"Finish"**.
 
-![WDH_2]()
+![WDH_2](https://github.com/marcuscanuto/Servidores/blob/main/WSM_2.gif)
 
 * Indo na seção **"Reservation"** e clicando com o botão direito e selecioando a opção "New Reservation" podemos reservar um endereço IP.
 
