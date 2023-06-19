@@ -223,3 +223,54 @@ Para seguir com a instalação siga o passo a passo:
 ![WSM_4](https://github.com/marcuscanuto/Servidores/blob/main/WSM_4.gif)
 
 
+***
+
+# DHCP
+
+O DHCP (Dynamic Host Configuration Protocol) é um serviço no Windows Server que permite a configuração automática e distribuição de endereços IP e outras configurações de rede para dispositivos em uma rede local. Ele simplifica o processo de configuração de redes, atribuindo dinamicamente endereços IP aos dispositivos conectados.
+
+## Instalando o DHCP
+
+Siga os passos a seguir:
+
+![WDH_1](https://github.com/marcuscanuto/Servidores/blob/main/WDH_1.gif)
+
+## Configurando DHCP
+
+*  Acesse **"Tools"** e em seguida **"DHCP"**.
+
+* Clique com o botão direito do mouse em cima de **"IPV4"** e selecione a opção **"New Scope"**.
+
+* Ao abrir a tela escolha o nome da configuração e faça a descrição.
+
+* Defina a faixa de IP. Para obter informações sobre como configurar um endereço IP, consulte o seguinte [LINK](https://www.hardware.com.br/tutoriais/endereco-ip-cidr/). Após preencher as informações pressione o "Next".
+
+* A próxima etapa é destinada à exclusão de uma faixa de IP. No entanto, nesta wiki específica, não iremos realizar nenhuma exclusão de faixa de IP. Pressione **"Next"**.
+
+* A próxima etapa define o quanto tempo uma máquina irá permanecer com um IP. Podemos definir com 1 dia e pressionar "Next". 
+
+* Defina o Getway. Nessa wiki vamos definir o servidor como como getway.
+
+* A próxima etapa é definir o DNS.
+
+* Pressione **"Next"** na próxima etapa.
+
+* Pressione **"Finish"**.
+
+![WDH_2]()
+
+* Indo na seção **"Reservation"** e clicando com o botão direito e selecioando a opção "New Reservation" podemos reservar um endereço IP.
+
+* Ao clicar com o botão direito em **"IPV4"** e selecionar a opção **"Reconcile All Scope"** e em seguida selecionar **"Verify"** poderá ver se toda a configuração está ok.
+
+* Ao clicar com o botão direito em **"IPV4"** e selecionar a opção **"Properties"** podemos definir as atualizações das estatísticas a cada 10h.
+
+* Ao clicar com o botão direito em **"IPV4"** e selecionar a opção **"Display statistcs"** podemos verificar as estatísticas.
+
+![WDH_3](https://github.com/marcuscanuto/Servidores/blob/main/WDH_3.gif)
+
+
+***
+
+
+# Active Directory
