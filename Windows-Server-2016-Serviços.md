@@ -273,4 +273,83 @@ Siga os passos a seguir:
 ***
 
 
-# Active Directory
+# Serviço de impressão e documento.
+
+Print and Document Services são serviços relacionados à impressão e documentação oferecidos por empresas ou departamentos internos. Eles incluem atividades como impressão, digitalização, gerenciamento de documentos, encadernação e acabamento, e serviços de envio e entrega. Esses serviços são úteis para empresas, instituições de ensino e escritórios governamentais, pois ajudam a otimizar o fluxo de trabalho, melhorar a organização e reduzir custos operacionais.
+
+
+## Instalando impressora.
+
+Siga os passos:
+
+![WIMP1]()
+
+## Configurando a impressora.
+
+Siga os passos:
+
+* Acesse **"Tools"** e me seguida em **"Print Management"**.
+
+* Em um Print Server, existem pastas importantes para o gerenciamento das impressoras:
+
+> Pasta **"Drivers"**: Armazena os drivers das impressoras suportadas pelo servidor.
+
+> Pasta **"Forms":** Guarda as formas de papel disponíveis para impressão.
+
+> Pasta **"Ports":** Contém informações sobre as portas de comunicação das impressoras.
+
+> Pasta **"Printers":** Lista todas as impressoras disponíveis no servidor.
+
+> Clique com o botão direito do mouse no servidor de impressão desejado. No menu de contexto, selecione a opção **"Properties"**.
+
+* Clique no botão **"Add Port"** (Adicionar Porta). Isso abrirá uma nova janela onde você pode selecionar o tipo de porta a ser adicionada.
+
+* Na nova janela, selecione a opção **"Standard TCP/IP Port"** (Porta TCP/IP Padrão) e clique em **"New Port"** (Nova Porta).
+
+* Na nova janela, insira o endereço IP da impressora na seção **"Printer Name or IP Address"** (Nome da Impressora ou Endereço IP). Certifique-se de inserir o endereço IP correto da impressora à qual você deseja adicionar a porta.
+
+* Clique em **"Next"** e em seguida em **"Finish".**
+
+
+![WIMP2]()
+
+* Para adicionar um drive acesse a aba **"drivers"** e em seguida clique em **"Add..."**.
+
+* Clique em **"Next".**
+
+* Escolha entre 32 bits ou 64 bits.
+
+* Ao adicionar uma nova porta TCP/IP no Print Server, você pode escolher o driver para instalar. O servidor já possui vários drivers pré-instalados para diferentes modelos de impressoras. Basta selecionar o driver correspondente ao modelo da impressora que será conectada à porta TCP/IP. Certifique-se de escolher o driver correto para garantir a compatibilidade e o funcionamento adequado da impressora.
+
+* Pressione **"Next"** e em seguida em **"Finish".**
+
+![WIMP](3)
+
+ Ao acessar a página web em `127.0.0.1/printers/` no Print Server, você pode verificar se o servidor está funcionando corretamente. No entanto, se você ainda não instalou nenhuma impressora, a página estará vazia, pois não há impressoras listadas. Após instalar uma impressora no servidor, a página exibirá as impressoras instaladas, mostrando seu nome, status e opções de gerenciamento.
+
+![WIMP](3.1)
+
+
+* Para adicionar uma impressora clique com o botão direito em cima do **"Printers"** e selecione a opção **"Add Printer".**
+
+* Selecione a opção **"Add a new printer using an existing port"** para adicionar a impressora na porta existente.
+
+*  Clique  em **"Install a New Driver"** para instalar um novo drive para impressora.
+
+* Escolha o Driver.
+
+* Escolha o nome de identificação para a impressora.
+
+* Clique em **"Finish".**
+
+![WIMP](4)
+
+![WIMP](4.1)
+
+* Podemos ver a impressora cadastrada em `127.0.0.1/printers/`
+
+* Clicando nela temos mais detalhes.
+
+* Na seção **"Properties"** iremos encontrar informações sobre a impressora.
+
+*
