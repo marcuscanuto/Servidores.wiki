@@ -282,7 +282,7 @@ Print and Document Services são serviços relacionados à impressão e document
 
 Siga os passos:
 
-![WIMP1]()
+![WIMP1](https://github.com/marcuscanuto/Servidores/blob/main/WIMP1.gif)
 
 ## Configurando a impressora.
 
@@ -311,7 +311,7 @@ Siga os passos:
 * Clique em **"Next"** e em seguida em **"Finish".**
 
 
-![WIMP2]()
+![WIMP2](https://github.com/marcuscanuto/Servidores/blob/main/WIMP2.gif)
 
 * Para adicionar um drive acesse a aba **"drivers"** e em seguida clique em **"Add..."**.
 
@@ -323,11 +323,10 @@ Siga os passos:
 
 * Pressione **"Next"** e em seguida em **"Finish".**
 
-![WIMP](3)
 
- Ao acessar a página web em `127.0.0.1/printers/` no Print Server, você pode verificar se o servidor está funcionando corretamente. No entanto, se você ainda não instalou nenhuma impressora, a página estará vazia, pois não há impressoras listadas. Após instalar uma impressora no servidor, a página exibirá as impressoras instaladas, mostrando seu nome, status e opções de gerenciamento.
+*  Ao acessar a página web em `127.0.0.1/printers/` no Print Server, você pode verificar se o servidor está funcionando corretamente. No entanto, se você ainda não instalou nenhuma impressora, a página estará vazia, pois não há impressoras listadas. Após instalar uma impressora no servidor, a página exibirá as impressoras instaladas, mostrando seu nome, status e opções de gerenciamento.
 
-![WIMP](3.1)
+![WIMP3](https://github.com/marcuscanuto/Servidores/blob/main/WIMP3.gif)
 
 
 * Para adicionar uma impressora clique com o botão direito em cima do **"Printers"** e selecione a opção **"Add Printer".**
@@ -342,14 +341,16 @@ Siga os passos:
 
 * Clique em **"Finish".**
 
-![WIMP](4)
-
-![WIMP](4.1)
-
 * Podemos ver a impressora cadastrada em `127.0.0.1/printers/`
 
 * Clicando nela temos mais detalhes.
 
 * Na seção **"Properties"** iremos encontrar informações sobre a impressora.
 
-*
+![WIMP4](https://github.com/marcuscanuto/Servidores/blob/main/WIMP4.gif)
+
+
+
+
+
+
