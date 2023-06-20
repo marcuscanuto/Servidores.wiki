@@ -351,6 +351,56 @@ Siga os passos:
 
 
 
+***
+
+# Active Directory
+
+O Active Directory (AD) é um serviço de diretório da Microsoft usado para gerenciar recursos de rede em ambientes empresariais. Ele organiza objetos de rede em uma estrutura hierárquica de domínios e fornece autenticação centralizada, autorização e políticas de segurança. O AD facilita a administração de usuários, grupos, computadores e permite a implantação de software e configurações em massa. É uma parte essencial da infraestrutura de rede, oferecendo recursos robustos de gerenciamento e segurança.
+
+## Instalando o Active Directory
+
+Basta seguir os passos:
+
+* No **"Gerenciador do Servidor"**, adicione o serviço "Active Directory Domain Services" marcando a opção correspondente, assim como fizemos anteriormente com outros serviços. Avance com **"Next"**.
+
+![ActiveD1]()
+
+* Na seção "features" marque a opção "Group Policy Management". Avance com **"Next".**  
+
+![ActiveD2]()
 
 
+*  Conclua a instalação  clicando em **"Finish".** Quando a instalação for concluída clique em **" Promote this server a domain controller".** Você poderá acessar a opção também clicando na bandeira ao lado da opção "manage".
 
+![ActiveD3]()
+
+![ActiveD4]()
+
+
+* No "Gerenciador do Servidor", escolha a opção **"Add a new forest"** (Adicionar uma nova floresta). Em seguida, digite o nome do domínio que você deseja usar. No seu caso, o exemplo é "canuto.local"
+
+
+![ActiveD5]()
+
+* Ao definir o "Forest functional level", é recomendado selecionar uma versão anterior do servidor para garantir compatibilidade com os computadores que irão se conectar. Já no "Domain functional level", opte pela versão atual do servidor. Certifique-se de marcar a opção para instalar o servidor de DNS. Em seguida, crie uma senha de administrador forte. Isso proporcionará maior segurança ao sistema.
+
+
+![ActiveD6]() 
+
+
+* Avance com o "Next" até aparecer a opção para colocar a NetBios do servidor. 
+
+* No processo de configuração do servidor, avance pressionando "Next" até encontrar a opção para inserir o nome NetBIOS. O nome NetBIOS costuma ser derivado do primeiro nome do domínio. Por exemplo, se o domínio for "canuto.local", o nome NetBIOS será "canuto".
+
+![ActiveD7]()
+
+* Avance até instalar o Active directory e a máquina será reiniciada. Podemos ver o nosso domínio funcionando e pronto para configuração. 
+
+![ActiveD8]()
+
+
+## Configurando o Active Directory
+
+
+* 
+ 
