@@ -402,5 +402,25 @@ Basta seguir os passos:
 ## Configurando o Active Directory
 
 
-* 
- 
+* Clique em "Tools" e em seguida em **"DNS" para ter acesso as configurações do DNS e ver as configurações pré-definidas.** 
+
+
+* Para criar uma nova configuração de DNS basta clicar com o botão direito do mouse e escolher as opções **"New Host"** e **"New Alias".** 
+
+* Ao clicar em "New Host", você terá acesso a uma janela na qual é possível adicionar hosts personalizados. Essa configuração é extremamente útil quando você deseja impedir o acesso a um determinado site. Basta inserir o endereço IP correspondente para redirecionar os usuários para uma página de sua escolha. 
+
+![ActiveD9](https://github.com/marcuscanuto/Servidores/blob/main/ActiveD9.gif)
+
+
+* Para criar um usuário siga os passos:
+
+* Crie uma organização e adicione o usuário com as informações e selecione a opção para o usuário mudar a senha no primeiro Login.
+
+* Quando o usuário for criado, você pode clicar com o botão direito e ir na opção "Properties" e verá todas as informações do usuário podendo edita-las. 
+
+* Podemos mudar as permissões do usuário em "Member Of".
+
+![ActiveD10](https://github.com/marcuscanuto/Servidores/blob/main/ActiveD10.gif) 
+
+
+
